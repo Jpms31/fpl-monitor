@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at_utc": "2026-11-30T14:29:38.986538+00:00",
+  "generated_at_utc": "2026-12-01T04:53:38.835740+00:00",
   "source": "Official Fantasy Premier League public API via GitHub Actions",
   "league": {
     "id": 369689,
@@ -14,8 +14,8 @@
     "id": 12,
     "name": "Gameweek 12",
     "deadline_time": "2026-11-27T18:30:00Z",
-    "finished": false,
-    "data_checked": false,
+    "finished": true,
+    "data_checked": true,
     "is_current": true,
     "is_next": false,
     "fixture_status": {
@@ -14139,7 +14139,7 @@
     }
   ],
   "errors": [],
-  "fixture_status_generated_at_utc": "2026-11-30T14:29:39.264935+00:00",
+  "fixture_status_generated_at_utc": "2026-12-01T04:53:39.036552+00:00",
   "fixtures": [
     {
       "id": 119,
