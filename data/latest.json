@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at_utc": "2026-12-01T23:29:25.278792+00:00",
+  "generated_at_utc": "2026-12-02T18:24:30.277119+00:00",
   "source": "Official Fantasy Premier League public API via GitHub Actions",
   "league": {
     "id": 369689,
@@ -48,19 +48,19 @@
         {
           "entry_id": 1766059,
           "team_name": "Santeam",
-          "points": 9,
+          "points": 10,
           "rank": 1
         },
         {
           "entry_id": 5728242,
           "team_name": "vitigna's team",
-          "points": 9,
+          "points": 10,
           "rank": 1
         },
         {
           "entry_id": 6029177,
           "team_name": "Xteam",
-          "points": 9,
+          "points": 10,
           "rank": 1
         }
       ],
@@ -68,19 +68,19 @@
         {
           "entry_id": 1766059,
           "team_name": "Santeam",
-          "points": 9,
+          "points": 10,
           "rank": 1
         },
         {
           "entry_id": 5728242,
           "team_name": "vitigna's team",
-          "points": 9,
+          "points": 10,
           "rank": 1
         },
         {
           "entry_id": 6029177,
           "team_name": "Xteam",
-          "points": 9,
+          "points": 10,
           "rank": 1
         },
         {
@@ -96,9 +96,9 @@
           "rank": 4
         }
       ],
-      "leading_points": 9,
+      "leading_points": 10,
       "my_rank_live": 1,
-      "my_points_live": 9,
+      "my_points_live": 10,
       "my_gap_to_lead": 0,
       "bottom_five": [
         {
@@ -369,19 +369,19 @@
         {
           "entry_id": 1766059,
           "team_name": "Santeam",
-          "points": 9,
+          "points": 11,
           "rank": 1
         },
         {
           "entry_id": 5728242,
           "team_name": "vitigna's team",
-          "points": 9,
+          "points": 11,
           "rank": 1
         },
         {
           "entry_id": 6029177,
           "team_name": "Xteam",
-          "points": 9,
+          "points": 11,
           "rank": 1
         }
       ],
@@ -389,19 +389,19 @@
         {
           "entry_id": 1766059,
           "team_name": "Santeam",
-          "points": 9,
+          "points": 11,
           "rank": 1
         },
         {
           "entry_id": 5728242,
           "team_name": "vitigna's team",
-          "points": 9,
+          "points": 11,
           "rank": 1
         },
         {
           "entry_id": 6029177,
           "team_name": "Xteam",
-          "points": 9,
+          "points": 11,
           "rank": 1
         },
         {
@@ -417,33 +417,33 @@
           "rank": 4
         }
       ],
-      "live_leading_points": 9,
+      "live_leading_points": 11,
       "my_live_rank": 1,
-      "my_live_points": 9,
+      "my_live_points": 11,
       "my_live_gap_to_lead": 0,
       "official_leaders": [
         {
           "entry_id": 1766059,
           "team_name": "Santeam",
           "rank": 1,
-          "points": 9
+          "points": 10
         },
         {
           "entry_id": 5728242,
           "team_name": "vitigna's team",
           "rank": 1,
-          "points": 9
+          "points": 10
         },
         {
           "entry_id": 6029177,
           "team_name": "Xteam",
           "rank": 1,
-          "points": 9
+          "points": 10
         }
       ],
-      "official_leading_points": 9,
+      "official_leading_points": 10,
       "my_official_rank": 1,
-      "my_official_points": 9,
+      "my_official_points": 10,
       "standings_ok": true,
       "live_source": "official_phase_standings",
       "error": null
@@ -870,7 +870,7 @@
       "captained_pct": 0.0,
       "vice_captained": 0,
       "approx_internal_eo_pct": 8.5,
-      "live_points": 9
+      "live_points": 10
     },
     {
       "element": 127,
@@ -1816,12 +1816,12 @@
       "manager_name": "João Santiago",
       "league_rank": 1,
       "league_last_rank": 2,
-      "league_total": 808,
-      "event_points_from_standings": 9,
+      "league_total": 809,
+      "event_points_from_standings": 10,
       "monthly_rank": 1,
       "monthly_last_rank": 0,
-      "monthly_total": 9,
-      "monthly_live_points": 9,
+      "monthly_total": 10,
+      "monthly_live_points": 11,
       "monthly_live_rank": 1,
       "is_me": true,
       "picks_status": "ok",
@@ -1951,10 +1951,10 @@
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "live_points": 9,
+          "live_points": 10,
           "minutes": 90,
-          "bonus": 1,
-          "bps": 39
+          "bonus": 2,
+          "bps": 40
         },
         {
           "element": 411,
@@ -3076,12 +3076,12 @@
       "manager_name": "Vitor Oliveira",
       "league_rank": 6,
       "league_last_rank": 10,
-      "league_total": 778,
-      "event_points_from_standings": 9,
+      "league_total": 779,
+      "event_points_from_standings": 10,
       "monthly_rank": 1,
       "monthly_last_rank": 0,
-      "monthly_total": 9,
-      "monthly_live_points": 9,
+      "monthly_total": 10,
+      "monthly_live_points": 11,
       "monthly_live_rank": 1,
       "is_me": false,
       "picks_status": "ok",
@@ -3225,10 +3225,10 @@
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "live_points": 9,
+          "live_points": 10,
           "minutes": 90,
-          "bonus": 1,
-          "bps": 39
+          "bonus": 2,
+          "bps": 40
         },
         {
           "element": 166,
@@ -4663,7 +4663,7 @@
           "live_points": 8,
           "minutes": 90,
           "bonus": 0,
-          "bps": 30
+          "bps": 29
         }
       ],
       "current_gw_transfers": [
@@ -6482,7 +6482,7 @@
           "live_points": 8,
           "minutes": 90,
           "bonus": 0,
-          "bps": 30
+          "bps": 29
         },
         {
           "element": 488,
@@ -7014,12 +7014,12 @@
       "manager_name": "Daniel Magalhães",
       "league_rank": 21,
       "league_last_rank": 21,
-      "league_total": 727,
-      "event_points_from_standings": 9,
+      "league_total": 728,
+      "event_points_from_standings": 10,
       "monthly_rank": 1,
       "monthly_last_rank": 0,
-      "monthly_total": 9,
-      "monthly_live_points": 9,
+      "monthly_total": 10,
+      "monthly_live_points": 11,
       "monthly_live_rank": 1,
       "is_me": false,
       "picks_status": "ok",
@@ -7121,10 +7121,10 @@
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "live_points": 9,
+          "live_points": 10,
           "minutes": 90,
-          "bonus": 1,
-          "bps": 39
+          "bonus": 2,
+          "bps": 40
         },
         {
           "element": 368,
@@ -7222,7 +7222,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 0,
-          "bps": 7
+          "bps": 9
         },
         {
           "element": 279,
@@ -7354,7 +7354,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 0,
-          "bps": 7
+          "bps": 9
         },
         {
           "element": 366,
@@ -8529,7 +8529,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 0,
-          "bps": 7
+          "bps": 9
         }
       ],
       "current_gw_transfers": [],
@@ -10905,7 +10905,7 @@
           "live_points": 8,
           "minutes": 90,
           "bonus": 0,
-          "bps": 30
+          "bps": 29
         },
         {
           "element": 124,
@@ -11555,7 +11555,7 @@
           "live_points": 8,
           "minutes": 90,
           "bonus": 0,
-          "bps": 30
+          "bps": 29
         }
       ],
       "current_gw_transfers": [
@@ -13328,10 +13328,10 @@
           "multiplier": 0,
           "is_captain": false,
           "is_vice_captain": false,
-          "live_points": 9,
+          "live_points": 10,
           "minutes": 90,
-          "bonus": 1,
-          "bps": 39
+          "bonus": 2,
+          "bps": 40
         },
         {
           "element": 176,
@@ -13359,7 +13359,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 0,
-          "bps": 7
+          "bps": 9
         }
       ],
       "current_gw_transfers": [],
@@ -13841,7 +13841,7 @@
           "live_points": 8,
           "minutes": 90,
           "bonus": 0,
-          "bps": 30
+          "bps": 29
         },
         {
           "element": 259,
@@ -13855,7 +13855,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 0,
-          "bps": 7
+          "bps": 9
         }
       ],
       "current_gw_transfers": [
@@ -13873,7 +13873,7 @@
     }
   ],
   "errors": [],
-  "fixture_status_generated_at_utc": "2026-12-01T23:29:25.479110+00:00",
+  "fixture_status_generated_at_utc": "2026-12-02T18:24:30.465499+00:00",
   "fixtures": [
     {
       "id": 125,
