@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at_utc": "2026-12-05T01:48:02.284138+00:00",
+  "generated_at_utc": "2026-12-05T09:50:39.405456+00:00",
   "source": "Official Fantasy Premier League public API via GitHub Actions",
   "league": {
     "id": 369689,
@@ -13949,7 +13949,7 @@
     }
   ],
   "errors": [],
-  "fixture_status_generated_at_utc": "2026-12-05T01:48:02.685344+00:00",
+  "fixture_status_generated_at_utc": "2026-12-05T09:50:39.603635+00:00",
   "fixtures": [
     {
       "id": 125,
