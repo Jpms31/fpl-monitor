@@ -36,6 +36,26 @@ def has_bonus_stats(fixture):
     return any(stat.get("identifier") == "bonus" for stat in fixture.get("stats", []))
 
 
+def is_provisionally_played(fixture, now):
+    """Full-time candidate, not an official final result.
+
+    Some FPL fixtures stay finished=false after 90 minutes. Require both a
+    recorded 90 minutes and a three-hour buffer after kickoff to avoid treating
+    stoppage time or a delayed match as completed.
+    """
+    if fixture.get("finished"):
+        return True
+    if not fixture.get("started"):
+        return False
+    try:
+        minutes = int(fixture.get("minutes") or 0)
+        kickoff_raw = fixture.get("kickoff_time")
+        kickoff = datetime.fromisoformat(kickoff_raw.replace("Z", "+00:00"))
+        return minutes >= 90 and (now - kickoff).total_seconds() >= 3 * 3600
+    except (AttributeError, TypeError, ValueError):
+        return False
+
+
 def normalize_fixture(fixture, teams):
     team_h = fixture.get("team_h")
     team_a = fixture.get("team_a")
@@ -86,7 +106,11 @@ def main():
         for team in bootstrap.get("teams", [])
     }
 
+    checked_at = datetime.now(timezone.utc)
     fixtures = [normalize_fixture(fixture, teams) for fixture in fixtures_raw]
+    for normalized, original in zip(fixtures, fixtures_raw):
+        normalized["provisional_full_time"] = is_provisionally_played(original, checked_at)
+
     finished_count = sum(1 for fixture in fixtures if fixture["finished"])
     in_progress_count = sum(1 for fixture in fixtures if fixture["status"] == "in_progress")
     not_started_count = sum(1 for fixture in fixtures if fixture["status"] == "not_started")
@@ -96,6 +120,15 @@ def main():
     )
     live_ok = snapshot.get("health", {}).get("live_ok") is True
     final_balance_ready = all_fixtures_finished and bonus_stats_complete and live_ok
+    # An explicitly provisional signal is useful for timely live reviews while
+    # retaining the strict official finished=true rule for final balances.
+    all_provisionally_played = all(f["provisional_full_time"] for f in fixtures)
+    provisional_balance_ready = (
+        not final_balance_ready
+        and all_provisionally_played
+        and all(f["bonus_stats_present"] for f in fixtures)
+        and live_ok
+    )
 
     if final_balance_ready:
         final_balance_reason = "all_official_fixtures_finished_bonus_present_live_ok"
@@ -120,6 +153,12 @@ def main():
         "any_fixture_in_progress": in_progress_count > 0,
         "bonus_stats_complete": bonus_stats_complete,
         "final_balance_ready": final_balance_ready,
+        "all_provisionally_played": all_provisionally_played,
+        "provisional_balance_ready": provisional_balance_ready,
+        "provisional_balance_disclaimer": (
+            "Match clocks reached 90 with a safety buffer and bonus fields are visible; "
+            "the FPL API has NOT confirmed all fixtures as finished. Results remain provisional."
+        ) if provisional_balance_ready else None,
         "final_balance_reason": final_balance_reason,
     }
 
