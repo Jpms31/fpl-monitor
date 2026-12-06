@@ -3,7 +3,9 @@ name: Update FPL monitor
 on:
   workflow_dispatch:
   schedule:
+    # Independent offsets reduce the impact of missed GitHub scheduled events.
     - cron: "3,18,33,48 * * * *"
+    - cron: "11,26,41,56 * * * *"
   push:
     branches: [main]
     paths:
@@ -18,7 +20,7 @@ permissions:
 
 concurrency:
   group: fpl-monitor-update
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   update:
