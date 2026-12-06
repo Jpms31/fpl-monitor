@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at_utc": "2026-12-06T00:34:35.306707+00:00",
+  "generated_at_utc": "2026-12-06T08:13:25.322830+00:00",
   "source": "Official Fantasy Premier League public API via GitHub Actions",
   "league": {
     "id": 369689,
@@ -4781,7 +4781,7 @@
           "live_points": 1,
           "minutes": 33,
           "bonus": 0,
-          "bps": 8
+          "bps": 9
         }
       ],
       "current_gw_transfers": [
@@ -5865,7 +5865,7 @@
           "live_points": 6,
           "minutes": 68,
           "bonus": 0,
-          "bps": 22
+          "bps": 20
         },
         {
           "element": 362,
@@ -6629,7 +6629,7 @@
           "live_points": 3,
           "minutes": 78,
           "bonus": 0,
-          "bps": 14
+          "bps": 11
         },
         {
           "element": 112,
@@ -7620,7 +7620,7 @@
           "live_points": 3,
           "minutes": 78,
           "bonus": 0,
-          "bps": 14
+          "bps": 11
         },
         {
           "element": 336,
@@ -9816,7 +9816,7 @@
           "live_points": 3,
           "minutes": 78,
           "bonus": 0,
-          "bps": 14
+          "bps": 11
         },
         {
           "element": 87,
@@ -10584,7 +10584,7 @@
           "live_points": 6,
           "minutes": 68,
           "bonus": 0,
-          "bps": 22
+          "bps": 20
         }
       ],
       "current_gw_transfers": [],
@@ -14629,7 +14629,7 @@
     }
   ],
   "errors": [],
-  "fixture_status_generated_at_utc": "2026-12-06T00:34:35.567880+00:00",
+  "fixture_status_generated_at_utc": "2026-12-06T08:13:25.497606+00:00",
   "fixtures": [
     {
       "id": 134,
