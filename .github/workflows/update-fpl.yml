@@ -35,6 +35,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Run offline regression tests
+        run: python -m unittest discover -s tests -p "test_*.py" -v
+
       - name: Collect and validate FPL data
         run: |
           set -o pipefail
