@@ -1,15 +1,16 @@
-generated_at_utc=2026-10-20T07:34:38Z
+generated_at_utc=2026-12-13T02:07:05Z
 
 === collect_snapshot.py ===
-Wrote data/latest.pending.json: GW7, 0 managers, 0 picks OK, 0 non-fatal errors
 Traceback (most recent call last):
   File "/home/runner/work/fpl-monitor/fpl-monitor/collect_snapshot.py", line 98, in <module>
     main()
-  File "/home/runner/work/fpl-monitor/fpl-monitor/collect_snapshot.py", line 86, in main
-    snapshot = validate_snapshot(PENDING_PATH)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/fpl-monitor/fpl-monitor/collect_snapshot.py", line 55, in validate_snapshot
-    raise RuntimeError("Refusing to publish snapshot: standings are not healthy")
-RuntimeError: Refusing to publish snapshot: standings are not healthy
+  File "/home/runner/work/fpl-monitor/fpl-monitor/collect_snapshot.py", line 85, in main
+    collector.main()
+  File "/home/runner/work/fpl-monitor/fpl-monitor/collector.py", line 150, in main
+    bootstrap = fetch_json(f"{BASE}/bootstrap-static/")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/fpl-monitor/fpl-monitor/collector.py", line 37, in fetch_json
+    raise RuntimeError(f"Failed to fetch {url}: {last}")
+RuntimeError: Failed to fetch https://fantasy.premierleague.com/api/bootstrap-static/: HTTP Error 403: Forbidden
 
 === fixture_guard.py ===
