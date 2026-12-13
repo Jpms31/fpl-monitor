@@ -32,8 +32,37 @@ def fetch_json(url, retries=3, timeout=12):
                 return json.loads(response.read().decode("utf-8"))
         except (HTTPError, URLError, TimeoutError, json.JSONDecodeError) as exc:
             last = exc
+            # A temporary upstream refusal at bootstrap has previously recovered
+            # on a later run. Allow one delayed retry, without bypassing access
+            # controls or repeatedly hammering a persistently forbidden endpoint.
+            if isinstance(exc, HTTPError) and exc.code == 403:
+                if url.rstrip("/").endswith("/bootstrap-static") and attempt == 0 and retries > 1:
+                    print("FPL bootstrap returned 403; retrying once after 60 seconds")
+                    time.sleep(60)
+                    continue
+                break
+            if isinstance(exc, HTTPError) and exc.code in (400, 401, 404):
+                break
             if attempt < retries - 1:
-                time.sleep(2 ** attempt)
+                delay = 2 ** attempt
+                if isinstance(exc, HTTPError) and exc.code in (429, 503):
+                    retry_after = exc.headers.get("Retry-After") if exc.headers else None
+                    if retry_after:
+                        from email.utils import parsedate_to_datetime
+                        try:
+                            requested = float(retry_after)
+                        except ValueError:
+                            try:
+                                requested = (parsedate_to_datetime(retry_after) - datetime.now(timezone.utc)).total_seconds()
+                            except (ValueError, TypeError, OverflowError):
+                                requested = 60
+                        # Do not retry early when the server asks for a long wait.
+                        if requested > 60:
+                            break
+                        delay = max(delay, requested)
+                    else:
+                        delay = max(delay, 15)
+                time.sleep(delay)
     raise RuntimeError(f"Failed to fetch {url}: {last}")
 
 
