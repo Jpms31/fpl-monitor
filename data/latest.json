@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at_utc": "2026-12-13T23:31:26.285633+00:00",
+  "generated_at_utc": "2026-12-14T05:58:11.094898+00:00",
   "source": "Official Fantasy Premier League public API via GitHub Actions",
   "league": {
     "id": 369689,
@@ -2521,7 +2521,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 1,
-          "bps": 25
+          "bps": 27
         },
         {
           "element": 40,
@@ -2774,7 +2774,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 1,
-          "bps": 25
+          "bps": 27
         },
         {
           "element": 366,
@@ -3125,7 +3125,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 0,
-          "bps": 17
+          "bps": 19
         },
         {
           "element": 68,
@@ -3620,7 +3620,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 1,
-          "bps": 25
+          "bps": 27
         },
         {
           "element": 453,
@@ -3704,7 +3704,7 @@
           "live_points": 1,
           "minutes": 90,
           "bonus": 0,
-          "bps": 1
+          "bps": 4
         },
         {
           "element": 173,
@@ -3896,7 +3896,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 1,
-          "bps": 25
+          "bps": 27
         },
         {
           "element": 106,
@@ -4456,7 +4456,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 1,
-          "bps": 25
+          "bps": 27
         },
         {
           "element": 366,
@@ -4714,7 +4714,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 1,
-          "bps": 25
+          "bps": 27
         },
         {
           "element": 453,
@@ -5063,7 +5063,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 1,
-          "bps": 25
+          "bps": 27
         },
         {
           "element": 379,
@@ -6094,7 +6094,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 1,
-          "bps": 25
+          "bps": 27
         },
         {
           "element": 271,
@@ -6636,7 +6636,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 1,
-          "bps": 25
+          "bps": 27
         },
         {
           "element": 124,
@@ -8554,7 +8554,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 1,
-          "bps": 25
+          "bps": 27
         },
         {
           "element": 40,
@@ -9280,7 +9280,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 1,
-          "bps": 25
+          "bps": 27
         },
         {
           "element": 453,
@@ -10219,7 +10219,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 0,
-          "bps": 17
+          "bps": 19
         },
         {
           "element": 469,
@@ -10425,7 +10425,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 1,
-          "bps": 25
+          "bps": 27
         },
         {
           "element": 106,
@@ -11242,7 +11242,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 1,
-          "bps": 25
+          "bps": 27
         },
         {
           "element": 366,
@@ -12276,7 +12276,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 1,
-          "bps": 25
+          "bps": 27
         },
         {
           "element": 366,
@@ -13598,7 +13598,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 1,
-          "bps": 25
+          "bps": 27
         },
         {
           "element": 453,
@@ -14108,7 +14108,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 1,
-          "bps": 25
+          "bps": 27
         },
         {
           "element": 411,
@@ -14224,7 +14224,7 @@
     }
   ],
   "errors": [],
-  "fixture_status_generated_at_utc": "2026-12-13T23:31:26.461253+00:00",
+  "fixture_status_generated_at_utc": "2026-12-14T05:58:11.298865+00:00",
   "fixtures": [
     {
       "id": 145,
