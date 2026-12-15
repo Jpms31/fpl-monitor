@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at_utc": "2026-12-15T01:24:43.641160+00:00",
+  "generated_at_utc": "2026-12-15T08:19:22.812288+00:00",
   "source": "Official Fantasy Premier League public API via GitHub Actions",
   "league": {
     "id": 369689,
@@ -1685,7 +1685,7 @@
           "live_points": 0,
           "minutes": 90,
           "bonus": 0,
-          "bps": 9
+          "bps": 4
         },
         {
           "element": 112,
@@ -2087,7 +2087,7 @@
           "live_points": 0,
           "minutes": 90,
           "bonus": 0,
-          "bps": 9
+          "bps": 4
         },
         {
           "element": 68,
@@ -2354,7 +2354,7 @@
           "live_points": 0,
           "minutes": 90,
           "bonus": 0,
-          "bps": 9
+          "bps": 4
         },
         {
           "element": 40,
@@ -2602,7 +2602,7 @@
           "live_points": 0,
           "minutes": 90,
           "bonus": 0,
-          "bps": 9
+          "bps": 4
         },
         {
           "element": 8,
@@ -2850,7 +2850,7 @@
           "live_points": 0,
           "minutes": 90,
           "bonus": 0,
-          "bps": 9
+          "bps": 4
         },
         {
           "element": 79,
@@ -3117,7 +3117,7 @@
           "live_points": 0,
           "minutes": 90,
           "bonus": 0,
-          "bps": 9
+          "bps": 4
         },
         {
           "element": 214,
@@ -4699,7 +4699,7 @@
           "live_points": 0,
           "minutes": 90,
           "bonus": 0,
-          "bps": 9
+          "bps": 4
         },
         {
           "element": 31,
@@ -5397,7 +5397,7 @@
           "live_points": 3,
           "minutes": 90,
           "bonus": 0,
-          "bps": 12
+          "bps": 13
         },
         {
           "element": 334,
@@ -5463,7 +5463,7 @@
           "live_points": 0,
           "minutes": 90,
           "bonus": 0,
-          "bps": 9
+          "bps": 4
         },
         {
           "element": 112,
@@ -6712,7 +6712,7 @@
           "live_points": 0,
           "minutes": 90,
           "bonus": 0,
-          "bps": 9
+          "bps": 4
         },
         {
           "element": 249,
@@ -8101,7 +8101,7 @@
           "live_points": 0,
           "minutes": 90,
           "bonus": 0,
-          "bps": 9
+          "bps": 4
         },
         {
           "element": 68,
@@ -8597,7 +8597,7 @@
           "live_points": 0,
           "minutes": 90,
           "bonus": 0,
-          "bps": 9
+          "bps": 4
         },
         {
           "element": 68,
@@ -8864,7 +8864,7 @@
           "live_points": 0,
           "minutes": 90,
           "bonus": 0,
-          "bps": 9
+          "bps": 4
         },
         {
           "element": 79,
@@ -9216,7 +9216,7 @@
           "live_points": 0,
           "minutes": 90,
           "bonus": 0,
-          "bps": 9
+          "bps": 4
         },
         {
           "element": 304,
@@ -10501,7 +10501,7 @@
           "live_points": 1,
           "minutes": 70,
           "bonus": 0,
-          "bps": 5
+          "bps": 8
         },
         {
           "element": 279,
@@ -11051,7 +11051,7 @@
           "live_points": 0,
           "minutes": 90,
           "bonus": 0,
-          "bps": 9
+          "bps": 4
         },
         {
           "element": 566,
@@ -11192,7 +11192,7 @@
           "live_points": 1,
           "minutes": 70,
           "bonus": 0,
-          "bps": 5
+          "bps": 8
         },
         {
           "element": 449,
@@ -12100,7 +12100,7 @@
           "live_points": 0,
           "minutes": 90,
           "bonus": 0,
-          "bps": 5
+          "bps": 8
         },
         {
           "element": 112,
@@ -12194,7 +12194,7 @@
           "live_points": 0,
           "minutes": 90,
           "bonus": 0,
-          "bps": 9
+          "bps": 4
         },
         {
           "element": 115,
@@ -13004,7 +13004,7 @@
           "live_points": 0,
           "minutes": 90,
           "bonus": 0,
-          "bps": 9
+          "bps": 4
         },
         {
           "element": 391,
@@ -13416,7 +13416,7 @@
           "live_points": 0,
           "minutes": 90,
           "bonus": 0,
-          "bps": 9
+          "bps": 4
         },
         {
           "element": 650,
@@ -13688,7 +13688,7 @@
           "live_points": 0,
           "minutes": 90,
           "bonus": 0,
-          "bps": 5
+          "bps": 8
         },
         {
           "element": 204,
@@ -14030,7 +14030,7 @@
           "live_points": 0,
           "minutes": 90,
           "bonus": 0,
-          "bps": 5
+          "bps": 8
         },
         {
           "element": 5,
@@ -14230,7 +14230,7 @@
     }
   ],
   "errors": [],
-  "fixture_status_generated_at_utc": "2026-12-15T01:24:43.960573+00:00",
+  "fixture_status_generated_at_utc": "2026-12-15T08:19:23.097884+00:00",
   "fixtures": [
     {
       "id": 145,
