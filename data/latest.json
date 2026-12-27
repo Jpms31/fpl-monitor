@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at_utc": "2026-12-27T02:52:42.130366+00:00",
+  "generated_at_utc": "2026-12-27T04:09:53.784635+00:00",
   "source": "Official Fantasy Premier League public API via GitHub Actions",
   "league": {
     "id": 369689,
@@ -11638,7 +11638,7 @@
           "live_points": 2,
           "minutes": 90,
           "bonus": 0,
-          "bps": 9
+          "bps": 6
         },
         {
           "element": 4,
@@ -13307,7 +13307,7 @@
           "live_points": 4,
           "minutes": 90,
           "bonus": 0,
-          "bps": 17
+          "bps": 20
         },
         {
           "element": 154,
@@ -14219,7 +14219,7 @@
     }
   ],
   "errors": [],
-  "fixture_status_generated_at_utc": "2026-12-27T02:52:42.386291+00:00",
+  "fixture_status_generated_at_utc": "2026-12-27T04:09:53.924045+00:00",
   "fixtures": [
     {
       "id": 161,
