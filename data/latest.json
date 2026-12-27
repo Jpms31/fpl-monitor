@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at_utc": "2026-12-27T15:44:58.017139+00:00",
+  "generated_at_utc": "2026-12-27T16:49:23.233541+00:00",
   "source": "Official Fantasy Premier League public API via GitHub Actions",
   "league": {
     "id": 369689,
@@ -23,8 +23,8 @@
       "completion_rule": "A match is final only when its official fixture has finished=true",
       "fixtures_total": 10,
       "fixtures_finished": 0,
-      "fixtures_in_progress": 8,
-      "fixtures_not_started": 2,
+      "fixtures_in_progress": 9,
+      "fixtures_not_started": 1,
       "all_fixtures_finished": false,
       "any_fixture_in_progress": true,
       "bonus_stats_complete": false,
@@ -77,8 +77,8 @@
         {
           "entry_id": 8008609,
           "team_name": "Change Name",
-          "points": 83,
-          "rank": 4
+          "points": 84,
+          "rank": 3
         },
         {
           "entry_id": 7074640,
@@ -88,82 +88,82 @@
         }
       ],
       "leading_points": 94,
-      "my_rank_live": 42,
+      "my_rank_live": 44,
       "my_points_live": 44,
       "my_gap_to_lead": 50,
       "bottom_five": [
         {
           "entry_id": 644934,
           "team_name": "js campinense",
-          "points": 30,
+          "points": 31,
           "rank": 47
         },
         {
           "entry_id": 1831903,
           "team_name": "muchachos",
-          "points": 37,
+          "points": 39,
           "rank": 46
         },
         {
           "entry_id": 6479497,
           "team_name": "Jugoplastika1975",
-          "points": 40,
+          "points": 42,
           "rank": 45
-        },
-        {
-          "entry_id": 1540071,
-          "team_name": "P&B Axadrezado",
-          "points": 44,
-          "rank": 42
-        },
-        {
-          "entry_id": 5028805,
-          "team_name": "strike first",
-          "points": 44,
-          "rank": 42
-        }
-      ],
-      "bottom_five_cutoff_points": 44,
-      "bottom_five_boundary_tied": true,
-      "bottom_five_candidates": [
-        {
-          "entry_id": 644934,
-          "team_name": "js campinense",
-          "points": 30,
-          "rank": 47
-        },
-        {
-          "entry_id": 1831903,
-          "team_name": "muchachos",
-          "points": 37,
-          "rank": 46
-        },
-        {
-          "entry_id": 6479497,
-          "team_name": "Jugoplastika1975",
-          "points": 40,
-          "rank": 45
-        },
-        {
-          "entry_id": 1540071,
-          "team_name": "P&B Axadrezado",
-          "points": 44,
-          "rank": 42
-        },
-        {
-          "entry_id": 5028805,
-          "team_name": "strike first",
-          "points": 44,
-          "rank": 42
         },
         {
           "entry_id": 1766059,
           "team_name": "Santeam",
           "points": 44,
+          "rank": 44
+        },
+        {
+          "entry_id": 1540071,
+          "team_name": "P&B Axadrezado",
+          "points": 45,
           "rank": 42
         }
       ],
-      "my_bottom_five_status": "boundary_tie"
+      "bottom_five_cutoff_points": 45,
+      "bottom_five_boundary_tied": true,
+      "bottom_five_candidates": [
+        {
+          "entry_id": 644934,
+          "team_name": "js campinense",
+          "points": 31,
+          "rank": 47
+        },
+        {
+          "entry_id": 1831903,
+          "team_name": "muchachos",
+          "points": 39,
+          "rank": 46
+        },
+        {
+          "entry_id": 6479497,
+          "team_name": "Jugoplastika1975",
+          "points": 42,
+          "rank": 45
+        },
+        {
+          "entry_id": 1766059,
+          "team_name": "Santeam",
+          "points": 44,
+          "rank": 44
+        },
+        {
+          "entry_id": 1540071,
+          "team_name": "P&B Axadrezado",
+          "points": 45,
+          "rank": 42
+        },
+        {
+          "entry_id": 1916072,
+          "team_name": "Caçapava FC",
+          "points": 45,
+          "rank": 42
+        }
+      ],
+      "my_bottom_five_status": "bottom_five"
     },
     "monthly": {
       "phase_id": 6,
@@ -194,7 +194,7 @@
         {
           "entry_id": 7605180,
           "team_name": "Agarrados FC",
-          "points": 359,
+          "points": 363,
           "rank": 3
         },
         {
@@ -211,7 +211,7 @@
         }
       ],
       "live_leading_points": 379,
-      "my_live_rank": 28,
+      "my_live_rank": 29,
       "my_live_points": 295,
       "my_live_gap_to_lead": 84,
       "official_leaders": [
@@ -459,7 +459,7 @@
       "captained_pct": 17.0,
       "vice_captained": 2,
       "approx_internal_eo_pct": 44.7,
-      "live_points": 0
+      "live_points": 1
     },
     {
       "element": 106,
@@ -594,18 +594,6 @@
       "live_points": 5
     },
     {
-      "element": 566,
-      "web_name": "Silva",
-      "team_short": "BOU",
-      "selected": 7,
-      "selected_pct": 14.9,
-      "captained": 0,
-      "captained_pct": 0.0,
-      "vice_captained": 0,
-      "approx_internal_eo_pct": 14.9,
-      "live_points": 2
-    },
-    {
       "element": 330,
       "web_name": "Bogle",
       "team_short": "LEE",
@@ -616,6 +604,18 @@
       "vice_captained": 0,
       "approx_internal_eo_pct": 14.9,
       "live_points": 3
+    },
+    {
+      "element": 566,
+      "web_name": "Silva",
+      "team_short": "BOU",
+      "selected": 7,
+      "selected_pct": 14.9,
+      "captained": 0,
+      "captained_pct": 0.0,
+      "vice_captained": 0,
+      "approx_internal_eo_pct": 14.9,
+      "live_points": 2
     },
     {
       "element": 379,
@@ -663,7 +663,7 @@
       "captained_pct": 0.0,
       "vice_captained": 1,
       "approx_internal_eo_pct": 12.8,
-      "live_points": 0
+      "live_points": 1
     },
     {
       "element": 497,
@@ -963,7 +963,7 @@
       "captained_pct": 0.0,
       "vice_captained": 0,
       "approx_internal_eo_pct": 4.3,
-      "live_points": 0
+      "live_points": 1
     },
     {
       "element": 138,
@@ -1035,7 +1035,7 @@
       "captained_pct": 0.0,
       "vice_captained": 0,
       "approx_internal_eo_pct": 2.1,
-      "live_points": 0
+      "live_points": 1
     },
     {
       "element": 488,
@@ -1047,7 +1047,7 @@
       "captained_pct": 0.0,
       "vice_captained": 0,
       "approx_internal_eo_pct": 2.1,
-      "live_points": 0
+      "live_points": 1
     },
     {
       "element": 32,
@@ -1287,7 +1287,7 @@
       "captained_pct": 0.0,
       "vice_captained": 0,
       "approx_internal_eo_pct": 2.1,
-      "live_points": 0
+      "live_points": 1
     },
     {
       "element": 390,
@@ -1431,7 +1431,7 @@
       "captained_pct": 0.0,
       "vice_captained": 1,
       "approx_internal_eo_pct": 2.1,
-      "live_points": 0
+      "live_points": 1
     },
     {
       "element": 667,
@@ -1681,9 +1681,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 5,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 27
+          "bps": 26
         },
         {
           "element": 124,
@@ -1948,9 +1948,9 @@
           "is_captain": false,
           "is_vice_captain": true,
           "live_points": 6,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 1,
-          "bps": 28
+          "bps": 31
         },
         {
           "element": 124,
@@ -1976,9 +1976,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 5,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 27
+          "bps": 26
         },
         {
           "element": 95,
@@ -2107,13 +2107,13 @@
       "manager_name": "Sérgio Costa",
       "league_rank": 3,
       "league_last_rank": 4,
-      "league_total": 1113,
-      "event_points_from_standings": 73,
+      "league_total": 1115,
+      "event_points_from_standings": 75,
       "monthly_rank": 6,
       "monthly_last_rank": 5,
-      "monthly_total": 343,
-      "monthly_live_points": 349,
-      "monthly_live_rank": 6,
+      "monthly_total": 345,
+      "monthly_live_points": 353,
+      "monthly_live_rank": 5,
       "is_me": false,
       "picks_status": "ok",
       "picks_error": null,
@@ -2228,10 +2228,10 @@
           "multiplier": 2,
           "is_captain": true,
           "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
+          "live_points": 1,
+          "minutes": 17,
           "bonus": 0,
-          "bps": 0
+          "bps": 11
         },
         {
           "element": 40,
@@ -2243,9 +2243,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 5,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 27
+          "bps": 26
         },
         {
           "element": 346,
@@ -2374,12 +2374,12 @@
       "manager_name": "Miguel Chumbinho",
       "league_rank": 4,
       "league_last_rank": 5,
-      "league_total": 1102,
-      "event_points_from_standings": 63,
+      "league_total": 1104,
+      "event_points_from_standings": 65,
       "monthly_rank": 2,
       "monthly_last_rank": 1,
-      "monthly_total": 359,
-      "monthly_live_points": 359,
+      "monthly_total": 361,
+      "monthly_live_points": 363,
       "monthly_live_rank": 3,
       "is_me": false,
       "picks_status": "ok",
@@ -2453,10 +2453,10 @@
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
+          "live_points": 1,
+          "minutes": 17,
           "bonus": 0,
-          "bps": 0
+          "bps": 2
         },
         {
           "element": 124,
@@ -2495,10 +2495,10 @@
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": true,
-          "live_points": 0,
-          "minutes": 0,
+          "live_points": 1,
+          "minutes": 17,
           "bonus": 0,
-          "bps": 0
+          "bps": 11
         },
         {
           "element": 453,
@@ -2594,7 +2594,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 1,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
           "bps": -2
         },
@@ -2607,10 +2607,10 @@
           "multiplier": 0,
           "is_captain": false,
           "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
+          "live_points": 1,
+          "minutes": 17,
           "bonus": 0,
-          "bps": 0
+          "bps": 4
         }
       ],
       "current_gw_transfers": [
@@ -2624,7 +2624,7 @@
           "time": "2026-12-25T08:28:58.938659Z"
         }
       ],
-      "gw_rank_live": 17
+      "gw_rank_live": 14
     },
     {
       "entry_id": 1766059,
@@ -2638,7 +2638,7 @@
       "monthly_last_rank": 18,
       "monthly_total": 295,
       "monthly_live_points": 295,
-      "monthly_live_rank": 28,
+      "monthly_live_rank": 29,
       "is_me": true,
       "picks_status": "ok",
       "picks_error": null,
@@ -2882,7 +2882,7 @@
           "time": "2026-12-25T22:52:53.525406Z"
         }
       ],
-      "gw_rank_live": 42
+      "gw_rank_live": 44
     },
     {
       "entry_id": 1663365,
@@ -3012,9 +3012,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 5,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 27
+          "bps": 26
         },
         {
           "element": 366,
@@ -3265,12 +3265,12 @@
       "manager_name": "Rui Silva",
       "league_rank": 7,
       "league_last_rank": 8,
-      "league_total": 1076,
-      "event_points_from_standings": 47,
+      "league_total": 1078,
+      "event_points_from_standings": 49,
       "monthly_rank": 37,
       "monthly_last_rank": 34,
-      "monthly_total": 272,
-      "monthly_live_points": 272,
+      "monthly_total": 274,
+      "monthly_live_points": 276,
       "monthly_live_rank": 40,
       "is_me": false,
       "picks_status": "ok",
@@ -3358,10 +3358,10 @@
           "multiplier": 2,
           "is_captain": true,
           "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
+          "live_points": 1,
+          "minutes": 17,
           "bonus": 0,
-          "bps": 0
+          "bps": 11
         },
         {
           "element": 15,
@@ -3623,13 +3623,271 @@
           "time": "2026-12-19T19:11:07.823243Z"
         }
       ],
-      "gw_rank_live": 39
+      "gw_rank_live": 38
+    },
+    {
+      "entry_id": 6479497,
+      "team_name": "Jugoplastika1975",
+      "manager_name": "Pedro Kontiki",
+      "league_rank": 8,
+      "league_last_rank": 6,
+      "league_total": 1077,
+      "event_points_from_standings": 42,
+      "monthly_rank": 22,
+      "monthly_last_rank": 11,
+      "monthly_total": 302,
+      "monthly_live_points": 304,
+      "monthly_live_rank": 23,
+      "is_me": false,
+      "picks_status": "ok",
+      "picks_error": null,
+      "active_chip": null,
+      "entry_history": {
+        "event": 17,
+        "points": 40,
+        "total_points": 1075,
+        "rank": 6928476,
+        "rank_sort": 6951180,
+        "overall_rank": 317651,
+        "percentile_rank": 65,
+        "overall_rank_percentage": "3",
+        "bank": 0,
+        "value": 1035,
+        "event_transfers": 1,
+        "event_transfers_cost": 0,
+        "points_on_bench": 21
+      },
+      "automatic_subs": [],
+      "picks": [
+        {
+          "element": 109,
+          "web_name": "Verbruggen",
+          "team": 5,
+          "team_short": "BHA",
+          "position": 1,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 7,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 30
+        },
+        {
+          "element": 8,
+          "web_name": "Calafiori",
+          "team": 1,
+          "team_short": "ARS",
+          "position": 2,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 0,
+          "minutes": 0,
+          "bonus": 0,
+          "bps": 0
+        },
+        {
+          "element": 330,
+          "web_name": "Bogle",
+          "team": 13,
+          "team_short": "LEE",
+          "position": 3,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 3,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 14
+        },
+        {
+          "element": 504,
+          "web_name": "Vuskovic",
+          "team": 5,
+          "team_short": "BHA",
+          "position": 4,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 8,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 28
+        },
+        {
+          "element": 68,
+          "web_name": "Tavernier",
+          "team": 3,
+          "team_short": "BOU",
+          "position": 5,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 2,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 18
+        },
+        {
+          "element": 453,
+          "web_name": "Barnes",
+          "team": 17,
+          "team_short": "NEW",
+          "position": 6,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 2,
+          "minutes": 84,
+          "bonus": 0,
+          "bps": 21
+        },
+        {
+          "element": 95,
+          "web_name": "O.Dango",
+          "team": 4,
+          "team_short": "BRE",
+          "position": 7,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 1,
+          "minutes": 58,
+          "bonus": 0,
+          "bps": 6
+        },
+        {
+          "element": 426,
+          "web_name": "B.Fernandes",
+          "team": 16,
+          "team_short": "MUN",
+          "position": 8,
+          "multiplier": 2,
+          "is_captain": true,
+          "is_vice_captain": false,
+          "live_points": 1,
+          "minutes": 17,
+          "bonus": 0,
+          "bps": 11
+        },
+        {
+          "element": 124,
+          "web_name": "Groß",
+          "team": 5,
+          "team_short": "BHA",
+          "position": 9,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 3,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 12
+        },
+        {
+          "element": 411,
+          "web_name": "Haaland",
+          "team": 15,
+          "team_short": "MCI",
+          "position": 10,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": true,
+          "live_points": 12,
+          "minutes": 90,
+          "bonus": 3,
+          "bps": 48
+        },
+        {
+          "element": 346,
+          "web_name": "Calvert-Lewin",
+          "team": 13,
+          "team_short": "LEE",
+          "position": 11,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 2,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 6
+        },
+        {
+          "element": 529,
+          "web_name": "Roefs",
+          "team": 20,
+          "team_short": "SUN",
+          "position": 12,
+          "multiplier": 0,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 6,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 27
+        },
+        {
+          "element": 79,
+          "web_name": "Evanilson",
+          "team": 3,
+          "team_short": "BOU",
+          "position": 13,
+          "multiplier": 0,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 1,
+          "minutes": 27,
+          "bonus": 0,
+          "bps": 6
+        },
+        {
+          "element": 112,
+          "web_name": "Van Hecke",
+          "team": 19,
+          "team_short": "TOT",
+          "position": 14,
+          "multiplier": 0,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 9,
+          "minutes": 90,
+          "bonus": 1,
+          "bps": 33
+        },
+        {
+          "element": 391,
+          "web_name": "Gvardiol",
+          "team": 15,
+          "team_short": "MCI",
+          "position": 15,
+          "multiplier": 0,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 5,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 20
+        }
+      ],
+      "current_gw_transfers": [
+        {
+          "element_in": 426,
+          "element_in_cost": 117,
+          "element_out": 366,
+          "element_out_cost": 80,
+          "entry": 6479497,
+          "event": 17,
+          "time": "2026-12-25T23:42:33.522746Z"
+        }
+      ],
+      "gw_rank_live": 45
     },
     {
       "entry_id": 1916072,
       "team_name": "Caçapava FC",
       "manager_name": "Nuno Oliveira",
-      "league_rank": 8,
+      "league_rank": 9,
       "league_last_rank": 7,
       "league_total": 1076,
       "event_points_from_standings": 45,
@@ -3890,265 +4148,7 @@
           "time": "2026-12-22T22:15:55.379010Z"
         }
       ],
-      "gw_rank_live": 41
-    },
-    {
-      "entry_id": 6479497,
-      "team_name": "Jugoplastika1975",
-      "manager_name": "Pedro Kontiki",
-      "league_rank": 9,
-      "league_last_rank": 6,
-      "league_total": 1075,
-      "event_points_from_standings": 40,
-      "monthly_rank": 22,
-      "monthly_last_rank": 11,
-      "monthly_total": 300,
-      "monthly_live_points": 300,
-      "monthly_live_rank": 24,
-      "is_me": false,
-      "picks_status": "ok",
-      "picks_error": null,
-      "active_chip": null,
-      "entry_history": {
-        "event": 17,
-        "points": 40,
-        "total_points": 1075,
-        "rank": 6928476,
-        "rank_sort": 6951180,
-        "overall_rank": 317651,
-        "percentile_rank": 65,
-        "overall_rank_percentage": "3",
-        "bank": 0,
-        "value": 1035,
-        "event_transfers": 1,
-        "event_transfers_cost": 0,
-        "points_on_bench": 21
-      },
-      "automatic_subs": [],
-      "picks": [
-        {
-          "element": 109,
-          "web_name": "Verbruggen",
-          "team": 5,
-          "team_short": "BHA",
-          "position": 1,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 7,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 30
-        },
-        {
-          "element": 8,
-          "web_name": "Calafiori",
-          "team": 1,
-          "team_short": "ARS",
-          "position": 2,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
-          "bonus": 0,
-          "bps": 0
-        },
-        {
-          "element": 330,
-          "web_name": "Bogle",
-          "team": 13,
-          "team_short": "LEE",
-          "position": 3,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 3,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 14
-        },
-        {
-          "element": 504,
-          "web_name": "Vuskovic",
-          "team": 5,
-          "team_short": "BHA",
-          "position": 4,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 8,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 28
-        },
-        {
-          "element": 68,
-          "web_name": "Tavernier",
-          "team": 3,
-          "team_short": "BOU",
-          "position": 5,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 2,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 18
-        },
-        {
-          "element": 453,
-          "web_name": "Barnes",
-          "team": 17,
-          "team_short": "NEW",
-          "position": 6,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 2,
-          "minutes": 84,
-          "bonus": 0,
-          "bps": 21
-        },
-        {
-          "element": 95,
-          "web_name": "O.Dango",
-          "team": 4,
-          "team_short": "BRE",
-          "position": 7,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 1,
-          "minutes": 58,
-          "bonus": 0,
-          "bps": 6
-        },
-        {
-          "element": 426,
-          "web_name": "B.Fernandes",
-          "team": 16,
-          "team_short": "MUN",
-          "position": 8,
-          "multiplier": 2,
-          "is_captain": true,
-          "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
-          "bonus": 0,
-          "bps": 0
-        },
-        {
-          "element": 124,
-          "web_name": "Groß",
-          "team": 5,
-          "team_short": "BHA",
-          "position": 9,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 3,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 12
-        },
-        {
-          "element": 411,
-          "web_name": "Haaland",
-          "team": 15,
-          "team_short": "MCI",
-          "position": 10,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": true,
-          "live_points": 12,
-          "minutes": 90,
-          "bonus": 3,
-          "bps": 48
-        },
-        {
-          "element": 346,
-          "web_name": "Calvert-Lewin",
-          "team": 13,
-          "team_short": "LEE",
-          "position": 11,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 2,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 6
-        },
-        {
-          "element": 529,
-          "web_name": "Roefs",
-          "team": 20,
-          "team_short": "SUN",
-          "position": 12,
-          "multiplier": 0,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 6,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 27
-        },
-        {
-          "element": 79,
-          "web_name": "Evanilson",
-          "team": 3,
-          "team_short": "BOU",
-          "position": 13,
-          "multiplier": 0,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 1,
-          "minutes": 27,
-          "bonus": 0,
-          "bps": 6
-        },
-        {
-          "element": 112,
-          "web_name": "Van Hecke",
-          "team": 19,
-          "team_short": "TOT",
-          "position": 14,
-          "multiplier": 0,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 9,
-          "minutes": 90,
-          "bonus": 1,
-          "bps": 33
-        },
-        {
-          "element": 391,
-          "web_name": "Gvardiol",
-          "team": 15,
-          "team_short": "MCI",
-          "position": 15,
-          "multiplier": 0,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 5,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 20
-        }
-      ],
-      "current_gw_transfers": [
-        {
-          "element_in": 426,
-          "element_in_cost": 117,
-          "element_out": 366,
-          "element_out_cost": 80,
-          "entry": 6479497,
-          "event": 17,
-          "time": "2026-12-25T23:42:33.522746Z"
-        }
-      ],
-      "gw_rank_live": 45
+      "gw_rank_live": 42
     },
     {
       "entry_id": 7074640,
@@ -4418,275 +4418,17 @@
       "gw_rank_live": 5
     },
     {
-      "entry_id": 1791982,
-      "team_name": "Ramiro's Team",
-      "manager_name": "Ramiro Luz",
-      "league_rank": 11,
-      "league_last_rank": 13,
-      "league_total": 1064,
-      "event_points_from_standings": 66,
-      "monthly_rank": 16,
-      "monthly_last_rank": 20,
-      "monthly_total": 314,
-      "monthly_live_points": 319,
-      "monthly_live_rank": 16,
-      "is_me": false,
-      "picks_status": "ok",
-      "picks_error": null,
-      "active_chip": null,
-      "entry_history": {
-        "event": 17,
-        "points": 61,
-        "total_points": 1059,
-        "rank": 1161316,
-        "rank_sort": 1172728,
-        "overall_rank": 520778,
-        "percentile_rank": 15,
-        "overall_rank_percentage": "5",
-        "bank": 18,
-        "value": 1038,
-        "event_transfers": 1,
-        "event_transfers_cost": 0,
-        "points_on_bench": 3
-      },
-      "automatic_subs": [],
-      "picks": [
-        {
-          "element": 109,
-          "web_name": "Verbruggen",
-          "team": 5,
-          "team_short": "BHA",
-          "position": 1,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 7,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 30
-        },
-        {
-          "element": 330,
-          "web_name": "Bogle",
-          "team": 13,
-          "team_short": "LEE",
-          "position": 2,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 3,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 14
-        },
-        {
-          "element": 362,
-          "web_name": "Jacquet",
-          "team": 14,
-          "team_short": "LIV",
-          "position": 3,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 2,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 9
-        },
-        {
-          "element": 115,
-          "web_name": "De Cuyper",
-          "team": 5,
-          "team_short": "BHA",
-          "position": 4,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 10,
-          "minutes": 80,
-          "bonus": 1,
-          "bps": 36
-        },
-        {
-          "element": 40,
-          "web_name": "Rogers",
-          "team": 6,
-          "team_short": "CHE",
-          "position": 5,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": true,
-          "live_points": 5,
-          "minutes": 86,
-          "bonus": 0,
-          "bps": 27
-        },
-        {
-          "element": 480,
-          "web_name": "Gibbs-White",
-          "team": 18,
-          "team_short": "NFO",
-          "position": 6,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
-          "bonus": 0,
-          "bps": 0
-        },
-        {
-          "element": 366,
-          "web_name": "Wirtz",
-          "team": 14,
-          "team_short": "LIV",
-          "position": 7,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 1,
-          "minutes": 19,
-          "bonus": 0,
-          "bps": 5
-        },
-        {
-          "element": 124,
-          "web_name": "Groß",
-          "team": 5,
-          "team_short": "BHA",
-          "position": 8,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 3,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 12
-        },
-        {
-          "element": 166,
-          "web_name": "N.Jackson",
-          "team": 2,
-          "team_short": "AVL",
-          "position": 9,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 9,
-          "minutes": 76,
-          "bonus": 3,
-          "bps": 38
-        },
-        {
-          "element": 346,
-          "web_name": "Calvert-Lewin",
-          "team": 13,
-          "team_short": "LEE",
-          "position": 10,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 2,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 6
-        },
-        {
-          "element": 411,
-          "web_name": "Haaland",
-          "team": 15,
-          "team_short": "MCI",
-          "position": 11,
-          "multiplier": 2,
-          "is_captain": true,
-          "is_vice_captain": false,
-          "live_points": 12,
-          "minutes": 90,
-          "bonus": 3,
-          "bps": 48
-        },
-        {
-          "element": 564,
-          "web_name": "Scherpen",
-          "team": 12,
-          "team_short": "IPS",
-          "position": 12,
-          "multiplier": 0,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
-          "bonus": 0,
-          "bps": 0
-        },
-        {
-          "element": 68,
-          "web_name": "Tavernier",
-          "team": 3,
-          "team_short": "BOU",
-          "position": 13,
-          "multiplier": 0,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 2,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 18
-        },
-        {
-          "element": 469,
-          "web_name": "N.Williams",
-          "team": 18,
-          "team_short": "NFO",
-          "position": 14,
-          "multiplier": 0,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
-          "bonus": 0,
-          "bps": 0
-        },
-        {
-          "element": 449,
-          "web_name": "Hall",
-          "team": 17,
-          "team_short": "NEW",
-          "position": 15,
-          "multiplier": 0,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 1,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 14
-        }
-      ],
-      "current_gw_transfers": [
-        {
-          "element_in": 346,
-          "element_in_cost": 64,
-          "element_out": 79,
-          "element_out_cost": 66,
-          "entry": 1791982,
-          "event": 17,
-          "time": "2026-12-19T18:10:36.333132Z"
-        }
-      ],
-      "gw_rank_live": 12
-    },
-    {
       "entry_id": 666501,
       "team_name": "Os Ursinhos",
       "manager_name": "Daniel Xavier",
-      "league_rank": 12,
+      "league_rank": 11,
       "league_last_rank": 9,
-      "league_total": 1063,
-      "event_points_from_standings": 48,
-      "monthly_rank": 39,
+      "league_total": 1065,
+      "event_points_from_standings": 50,
+      "monthly_rank": 38,
       "monthly_last_rank": 32,
-      "monthly_total": 272,
-      "monthly_live_points": 289,
+      "monthly_total": 274,
+      "monthly_live_points": 293,
       "monthly_live_rank": 30,
       "is_me": false,
       "picks_status": "ok",
@@ -4830,10 +4572,10 @@
           "multiplier": 2,
           "is_captain": true,
           "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
+          "live_points": 1,
+          "minutes": 17,
           "bonus": 0,
-          "bps": 0
+          "bps": 11
         },
         {
           "element": 165,
@@ -4949,7 +4691,265 @@
           "time": "2026-12-20T17:59:54.681657Z"
         }
       ],
-      "gw_rank_live": 37
+      "gw_rank_live": 36
+    },
+    {
+      "entry_id": 1791982,
+      "team_name": "Ramiro's Team",
+      "manager_name": "Ramiro Luz",
+      "league_rank": 12,
+      "league_last_rank": 13,
+      "league_total": 1065,
+      "event_points_from_standings": 67,
+      "monthly_rank": 16,
+      "monthly_last_rank": 20,
+      "monthly_total": 315,
+      "monthly_live_points": 321,
+      "monthly_live_rank": 17,
+      "is_me": false,
+      "picks_status": "ok",
+      "picks_error": null,
+      "active_chip": null,
+      "entry_history": {
+        "event": 17,
+        "points": 61,
+        "total_points": 1059,
+        "rank": 1161316,
+        "rank_sort": 1172728,
+        "overall_rank": 520778,
+        "percentile_rank": 15,
+        "overall_rank_percentage": "5",
+        "bank": 18,
+        "value": 1038,
+        "event_transfers": 1,
+        "event_transfers_cost": 0,
+        "points_on_bench": 3
+      },
+      "automatic_subs": [],
+      "picks": [
+        {
+          "element": 109,
+          "web_name": "Verbruggen",
+          "team": 5,
+          "team_short": "BHA",
+          "position": 1,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 7,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 30
+        },
+        {
+          "element": 330,
+          "web_name": "Bogle",
+          "team": 13,
+          "team_short": "LEE",
+          "position": 2,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 3,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 14
+        },
+        {
+          "element": 362,
+          "web_name": "Jacquet",
+          "team": 14,
+          "team_short": "LIV",
+          "position": 3,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 2,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 9
+        },
+        {
+          "element": 115,
+          "web_name": "De Cuyper",
+          "team": 5,
+          "team_short": "BHA",
+          "position": 4,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 10,
+          "minutes": 80,
+          "bonus": 1,
+          "bps": 36
+        },
+        {
+          "element": 40,
+          "web_name": "Rogers",
+          "team": 6,
+          "team_short": "CHE",
+          "position": 5,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": true,
+          "live_points": 5,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 26
+        },
+        {
+          "element": 480,
+          "web_name": "Gibbs-White",
+          "team": 18,
+          "team_short": "NFO",
+          "position": 6,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 1,
+          "minutes": 17,
+          "bonus": 0,
+          "bps": 4
+        },
+        {
+          "element": 366,
+          "web_name": "Wirtz",
+          "team": 14,
+          "team_short": "LIV",
+          "position": 7,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 1,
+          "minutes": 19,
+          "bonus": 0,
+          "bps": 5
+        },
+        {
+          "element": 124,
+          "web_name": "Groß",
+          "team": 5,
+          "team_short": "BHA",
+          "position": 8,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 3,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 12
+        },
+        {
+          "element": 166,
+          "web_name": "N.Jackson",
+          "team": 2,
+          "team_short": "AVL",
+          "position": 9,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 9,
+          "minutes": 76,
+          "bonus": 3,
+          "bps": 38
+        },
+        {
+          "element": 346,
+          "web_name": "Calvert-Lewin",
+          "team": 13,
+          "team_short": "LEE",
+          "position": 10,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 2,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 6
+        },
+        {
+          "element": 411,
+          "web_name": "Haaland",
+          "team": 15,
+          "team_short": "MCI",
+          "position": 11,
+          "multiplier": 2,
+          "is_captain": true,
+          "is_vice_captain": false,
+          "live_points": 12,
+          "minutes": 90,
+          "bonus": 3,
+          "bps": 48
+        },
+        {
+          "element": 564,
+          "web_name": "Scherpen",
+          "team": 12,
+          "team_short": "IPS",
+          "position": 12,
+          "multiplier": 0,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 0,
+          "minutes": 0,
+          "bonus": 0,
+          "bps": 0
+        },
+        {
+          "element": 68,
+          "web_name": "Tavernier",
+          "team": 3,
+          "team_short": "BOU",
+          "position": 13,
+          "multiplier": 0,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 2,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 18
+        },
+        {
+          "element": 469,
+          "web_name": "N.Williams",
+          "team": 18,
+          "team_short": "NFO",
+          "position": 14,
+          "multiplier": 0,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 0,
+          "minutes": 0,
+          "bonus": 0,
+          "bps": 0
+        },
+        {
+          "element": 449,
+          "web_name": "Hall",
+          "team": 17,
+          "team_short": "NEW",
+          "position": 15,
+          "multiplier": 0,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 1,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 14
+        }
+      ],
+      "current_gw_transfers": [
+        {
+          "element_in": 346,
+          "element_in_cost": 64,
+          "element_out": 79,
+          "element_out_cost": 66,
+          "entry": 1791982,
+          "event": 17,
+          "time": "2026-12-19T18:10:36.333132Z"
+        }
+      ],
+      "gw_rank_live": 12
     },
     {
       "entry_id": 8701577,
@@ -4957,12 +4957,12 @@
       "manager_name": "Pedro Regadas",
       "league_rank": 13,
       "league_last_rank": 18,
-      "league_total": 1058,
-      "event_points_from_standings": 75,
+      "league_total": 1059,
+      "event_points_from_standings": 76,
       "monthly_rank": 4,
       "monthly_last_rank": 4,
-      "monthly_total": 347,
-      "monthly_live_points": 347,
+      "monthly_total": 348,
+      "monthly_live_points": 349,
       "monthly_live_rank": 7,
       "is_me": false,
       "picks_status": "ok",
@@ -5050,10 +5050,10 @@
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
+          "live_points": 1,
+          "minutes": 17,
           "bonus": 0,
-          "bps": 0
+          "bps": 4
         },
         {
           "element": 366,
@@ -5205,13 +5205,13 @@
       "manager_name": "Daniel Santos",
       "league_rank": 14,
       "league_last_rank": 11,
-      "league_total": 1053,
-      "event_points_from_standings": 53,
+      "league_total": 1054,
+      "event_points_from_standings": 54,
       "monthly_rank": 9,
       "monthly_last_rank": 7,
-      "monthly_total": 322,
-      "monthly_live_points": 322,
-      "monthly_live_rank": 13,
+      "monthly_total": 323,
+      "monthly_live_points": 324,
+      "monthly_live_rank": 12,
       "is_me": false,
       "picks_status": "ok",
       "picks_error": null,
@@ -5326,10 +5326,10 @@
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": true,
-          "live_points": 0,
-          "minutes": 0,
+          "live_points": 1,
+          "minutes": 17,
           "bonus": 0,
-          "bps": 0
+          "bps": 4
         },
         {
           "element": 95,
@@ -5455,7 +5455,7 @@
           "time": "2026-12-25T17:35:36.284693Z"
         }
       ],
-      "gw_rank_live": 32
+      "gw_rank_live": 31
     },
     {
       "entry_id": 6029177,
@@ -5613,9 +5613,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 5,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 27
+          "bps": 26
         },
         {
           "element": 166,
@@ -5716,10 +5716,268 @@
       "gw_rank_live": 2
     },
     {
+      "entry_id": 5028805,
+      "team_name": "strike first",
+      "manager_name": "Nuno Cunha",
+      "league_rank": 16,
+      "league_last_rank": 12,
+      "league_total": 1046,
+      "event_points_from_standings": 46,
+      "monthly_rank": 23,
+      "monthly_last_rank": 16,
+      "monthly_total": 298,
+      "monthly_live_points": 300,
+      "monthly_live_rank": 25,
+      "is_me": false,
+      "picks_status": "ok",
+      "picks_error": null,
+      "active_chip": null,
+      "entry_history": {
+        "event": 17,
+        "points": 44,
+        "total_points": 1044,
+        "rank": 5791821,
+        "rank_sort": 5818773,
+        "overall_rank": 768517,
+        "percentile_rank": 55,
+        "overall_rank_percentage": "7",
+        "bank": 30,
+        "value": 1034,
+        "event_transfers": 1,
+        "event_transfers_cost": 0,
+        "points_on_bench": 10
+      },
+      "automatic_subs": [],
+      "picks": [
+        {
+          "element": 597,
+          "web_name": "Suzuki",
+          "team": 2,
+          "team_short": "AVL",
+          "position": 1,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 8,
+          "minutes": 90,
+          "bonus": 1,
+          "bps": 33
+        },
+        {
+          "element": 115,
+          "web_name": "De Cuyper",
+          "team": 5,
+          "team_short": "BHA",
+          "position": 2,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 10,
+          "minutes": 80,
+          "bonus": 1,
+          "bps": 36
+        },
+        {
+          "element": 4,
+          "web_name": "Gabriel",
+          "team": 1,
+          "team_short": "ARS",
+          "position": 3,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 0,
+          "minutes": 0,
+          "bonus": 0,
+          "bps": 0
+        },
+        {
+          "element": 504,
+          "web_name": "Vuskovic",
+          "team": 5,
+          "team_short": "BHA",
+          "position": 4,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 8,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 28
+        },
+        {
+          "element": 52,
+          "web_name": "Alysson",
+          "team": 2,
+          "team_short": "AVL",
+          "position": 5,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 0,
+          "minutes": 0,
+          "bonus": 0,
+          "bps": 0
+        },
+        {
+          "element": 366,
+          "web_name": "Wirtz",
+          "team": 14,
+          "team_short": "LIV",
+          "position": 6,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": true,
+          "live_points": 1,
+          "minutes": 19,
+          "bonus": 0,
+          "bps": 5
+        },
+        {
+          "element": 86,
+          "web_name": "Lewis-Potter",
+          "team": 4,
+          "team_short": "BRE",
+          "position": 7,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 3,
+          "minutes": 71,
+          "bonus": 0,
+          "bps": 16
+        },
+        {
+          "element": 124,
+          "web_name": "Groß",
+          "team": 5,
+          "team_short": "BHA",
+          "position": 8,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 3,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 12
+        },
+        {
+          "element": 426,
+          "web_name": "B.Fernandes",
+          "team": 16,
+          "team_short": "MUN",
+          "position": 9,
+          "multiplier": 2,
+          "is_captain": true,
+          "is_vice_captain": false,
+          "live_points": 1,
+          "minutes": 17,
+          "bonus": 0,
+          "bps": 11
+        },
+        {
+          "element": 379,
+          "web_name": "Isak",
+          "team": 14,
+          "team_short": "LIV",
+          "position": 10,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 2,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 8
+        },
+        {
+          "element": 166,
+          "web_name": "N.Jackson",
+          "team": 2,
+          "team_short": "AVL",
+          "position": 11,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 9,
+          "minutes": 76,
+          "bonus": 3,
+          "bps": 38
+        },
+        {
+          "element": 385,
+          "web_name": "Trafford",
+          "team": 13,
+          "team_short": "LEE",
+          "position": 12,
+          "multiplier": 0,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 2,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 13
+        },
+        {
+          "element": 598,
+          "web_name": "Elvedi",
+          "team": 13,
+          "team_short": "LEE",
+          "position": 13,
+          "multiplier": 0,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 3,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 9
+        },
+        {
+          "element": 79,
+          "web_name": "Evanilson",
+          "team": 3,
+          "team_short": "BOU",
+          "position": 14,
+          "multiplier": 0,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 1,
+          "minutes": 27,
+          "bonus": 0,
+          "bps": 6
+        },
+        {
+          "element": 60,
+          "web_name": "Hill",
+          "team": 3,
+          "team_short": "BOU",
+          "position": 15,
+          "multiplier": 0,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 4,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 15
+        }
+      ],
+      "current_gw_transfers": [
+        {
+          "element_in": 52,
+          "element_in_cost": 51,
+          "element_out": 68,
+          "element_out_cost": 68,
+          "entry": 5028805,
+          "event": 17,
+          "time": "2026-12-26T10:16:53.674879Z"
+        }
+      ],
+      "gw_rank_live": 41
+    },
+    {
       "entry_id": 2946089,
       "team_name": "Pogi Team",
       "manager_name": "Marcelo Pais",
-      "league_rank": 16,
+      "league_rank": 17,
       "league_last_rank": 14,
       "league_total": 1044,
       "event_points_from_standings": 54,
@@ -5955,9 +6213,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 3,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 0
+          "bps": -1
         }
       ],
       "current_gw_transfers": [
@@ -5983,276 +6241,18 @@
       "gw_rank_live": 31
     },
     {
-      "entry_id": 5028805,
-      "team_name": "strike first",
-      "manager_name": "Nuno Cunha",
-      "league_rank": 17,
-      "league_last_rank": 12,
-      "league_total": 1044,
-      "event_points_from_standings": 44,
-      "monthly_rank": 24,
-      "monthly_last_rank": 16,
-      "monthly_total": 296,
-      "monthly_live_points": 296,
-      "monthly_live_rank": 27,
-      "is_me": false,
-      "picks_status": "ok",
-      "picks_error": null,
-      "active_chip": null,
-      "entry_history": {
-        "event": 17,
-        "points": 44,
-        "total_points": 1044,
-        "rank": 5791821,
-        "rank_sort": 5818773,
-        "overall_rank": 768517,
-        "percentile_rank": 55,
-        "overall_rank_percentage": "7",
-        "bank": 30,
-        "value": 1034,
-        "event_transfers": 1,
-        "event_transfers_cost": 0,
-        "points_on_bench": 10
-      },
-      "automatic_subs": [],
-      "picks": [
-        {
-          "element": 597,
-          "web_name": "Suzuki",
-          "team": 2,
-          "team_short": "AVL",
-          "position": 1,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 8,
-          "minutes": 90,
-          "bonus": 1,
-          "bps": 33
-        },
-        {
-          "element": 115,
-          "web_name": "De Cuyper",
-          "team": 5,
-          "team_short": "BHA",
-          "position": 2,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 10,
-          "minutes": 80,
-          "bonus": 1,
-          "bps": 36
-        },
-        {
-          "element": 4,
-          "web_name": "Gabriel",
-          "team": 1,
-          "team_short": "ARS",
-          "position": 3,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
-          "bonus": 0,
-          "bps": 0
-        },
-        {
-          "element": 504,
-          "web_name": "Vuskovic",
-          "team": 5,
-          "team_short": "BHA",
-          "position": 4,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 8,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 28
-        },
-        {
-          "element": 52,
-          "web_name": "Alysson",
-          "team": 2,
-          "team_short": "AVL",
-          "position": 5,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
-          "bonus": 0,
-          "bps": 0
-        },
-        {
-          "element": 366,
-          "web_name": "Wirtz",
-          "team": 14,
-          "team_short": "LIV",
-          "position": 6,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": true,
-          "live_points": 1,
-          "minutes": 19,
-          "bonus": 0,
-          "bps": 5
-        },
-        {
-          "element": 86,
-          "web_name": "Lewis-Potter",
-          "team": 4,
-          "team_short": "BRE",
-          "position": 7,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 3,
-          "minutes": 71,
-          "bonus": 0,
-          "bps": 16
-        },
-        {
-          "element": 124,
-          "web_name": "Groß",
-          "team": 5,
-          "team_short": "BHA",
-          "position": 8,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 3,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 12
-        },
-        {
-          "element": 426,
-          "web_name": "B.Fernandes",
-          "team": 16,
-          "team_short": "MUN",
-          "position": 9,
-          "multiplier": 2,
-          "is_captain": true,
-          "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
-          "bonus": 0,
-          "bps": 0
-        },
-        {
-          "element": 379,
-          "web_name": "Isak",
-          "team": 14,
-          "team_short": "LIV",
-          "position": 10,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 2,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 8
-        },
-        {
-          "element": 166,
-          "web_name": "N.Jackson",
-          "team": 2,
-          "team_short": "AVL",
-          "position": 11,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 9,
-          "minutes": 76,
-          "bonus": 3,
-          "bps": 38
-        },
-        {
-          "element": 385,
-          "web_name": "Trafford",
-          "team": 13,
-          "team_short": "LEE",
-          "position": 12,
-          "multiplier": 0,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 2,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 13
-        },
-        {
-          "element": 598,
-          "web_name": "Elvedi",
-          "team": 13,
-          "team_short": "LEE",
-          "position": 13,
-          "multiplier": 0,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 3,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 9
-        },
-        {
-          "element": 79,
-          "web_name": "Evanilson",
-          "team": 3,
-          "team_short": "BOU",
-          "position": 14,
-          "multiplier": 0,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 1,
-          "minutes": 27,
-          "bonus": 0,
-          "bps": 6
-        },
-        {
-          "element": 60,
-          "web_name": "Hill",
-          "team": 3,
-          "team_short": "BOU",
-          "position": 15,
-          "multiplier": 0,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 4,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 15
-        }
-      ],
-      "current_gw_transfers": [
-        {
-          "element_in": 52,
-          "element_in_cost": 51,
-          "element_out": 68,
-          "element_out_cost": 68,
-          "entry": 5028805,
-          "event": 17,
-          "time": "2026-12-26T10:16:53.674879Z"
-        }
-      ],
-      "gw_rank_live": 42
-    },
-    {
       "entry_id": 6138377,
       "team_name": "M@chine",
       "manager_name": "Nuno Moutinho",
       "league_rank": 18,
       "league_last_rank": 17,
-      "league_total": 1035,
-      "event_points_from_standings": 51,
-      "monthly_rank": 14,
+      "league_total": 1037,
+      "event_points_from_standings": 53,
+      "monthly_rank": 11,
       "monthly_last_rank": 8,
-      "monthly_total": 318,
-      "monthly_live_points": 318,
-      "monthly_live_rank": 17,
+      "monthly_total": 320,
+      "monthly_live_points": 322,
+      "monthly_live_rank": 16,
       "is_me": false,
       "picks_status": "ok",
       "picks_error": null,
@@ -6353,10 +6353,10 @@
           "multiplier": 2,
           "is_captain": true,
           "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
+          "live_points": 1,
+          "minutes": 17,
           "bonus": 0,
-          "bps": 0
+          "bps": 11
         },
         {
           "element": 124,
@@ -6798,12 +6798,12 @@
       "manager_name": "Rui Santos",
       "league_rank": 20,
       "league_last_rank": 21,
-      "league_total": 1026,
-      "event_points_from_standings": 55,
+      "league_total": 1027,
+      "event_points_from_standings": 56,
       "monthly_rank": 42,
       "monthly_last_rank": 43,
-      "monthly_total": 266,
-      "monthly_live_points": 266,
+      "monthly_total": 267,
+      "monthly_live_points": 268,
       "monthly_live_rank": 42,
       "is_me": false,
       "picks_status": "ok",
@@ -6891,10 +6891,10 @@
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
+          "live_points": 1,
+          "minutes": 17,
           "bonus": 0,
-          "bps": 0
+          "bps": 4
         },
         {
           "element": 124,
@@ -7056,12 +7056,12 @@
       "manager_name": "Bernardo Pinho",
       "league_rank": 21,
       "league_last_rank": 19,
-      "league_total": 1024,
-      "event_points_from_standings": 47,
-      "monthly_rank": 46,
+      "league_total": 1025,
+      "event_points_from_standings": 48,
+      "monthly_rank": 45,
       "monthly_last_rank": 45,
-      "monthly_total": 256,
-      "monthly_live_points": 256,
+      "monthly_total": 257,
+      "monthly_live_points": 258,
       "monthly_live_rank": 46,
       "is_me": false,
       "picks_status": "ok",
@@ -7149,10 +7149,10 @@
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
+          "live_points": 1,
+          "minutes": 17,
           "bonus": 0,
-          "bps": 0
+          "bps": 4
         },
         {
           "element": 124,
@@ -7276,7 +7276,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 1,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
           "bps": -2
         },
@@ -7440,9 +7440,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 5,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 27
+          "bps": 26
         },
         {
           "element": 249,
@@ -7568,7 +7568,7 @@
       "monthly_last_rank": 28,
       "monthly_total": 289,
       "monthly_live_points": 289,
-      "monthly_live_rank": 30,
+      "monthly_live_rank": 31,
       "is_me": false,
       "picks_status": "ok",
       "picks_error": null,
@@ -7802,7 +7802,7 @@
         }
       ],
       "current_gw_transfers": [],
-      "gw_rank_live": 28
+      "gw_rank_live": 29
     },
     {
       "entry_id": 644934,
@@ -7810,12 +7810,12 @@
       "manager_name": "Marcio Gomes",
       "league_rank": 24,
       "league_last_rank": 14,
-      "league_total": 1016,
-      "event_points_from_standings": 30,
+      "league_total": 1017,
+      "event_points_from_standings": 31,
       "monthly_rank": 47,
       "monthly_last_rank": 38,
-      "monthly_total": 246,
-      "monthly_live_points": 248,
+      "monthly_total": 247,
+      "monthly_live_points": 250,
       "monthly_live_rank": 47,
       "is_me": false,
       "picks_status": "ok",
@@ -7904,9 +7904,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 2,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 12
+          "bps": 13
         },
         {
           "element": 52,
@@ -7959,10 +7959,10 @@
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
+          "live_points": 1,
+          "minutes": 17,
           "bonus": 0,
-          "bps": 0
+          "bps": 11
         },
         {
           "element": 79,
@@ -8086,13 +8086,13 @@
       "manager_name": "Tiago Silva",
       "league_rank": 25,
       "league_last_rank": 24,
-      "league_total": 1003,
-      "event_points_from_standings": 53,
+      "league_total": 1004,
+      "event_points_from_standings": 54,
       "monthly_rank": 20,
       "monthly_last_rank": 13,
-      "monthly_total": 307,
-      "monthly_live_points": 307,
-      "monthly_live_rank": 21,
+      "monthly_total": 308,
+      "monthly_live_points": 309,
+      "monthly_live_rank": 20,
       "is_me": false,
       "picks_status": "ok",
       "picks_error": null,
@@ -8207,10 +8207,10 @@
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": true,
-          "live_points": 0,
-          "minutes": 0,
+          "live_points": 1,
+          "minutes": 17,
           "bonus": 0,
-          "bps": 0
+          "bps": 11
         },
         {
           "element": 453,
@@ -8390,7 +8390,7 @@
           "time": "2026-12-25T20:52:18.300679Z"
         }
       ],
-      "gw_rank_live": 32
+      "gw_rank_live": 31
     },
     {
       "entry_id": 7052441,
@@ -8398,13 +8398,13 @@
       "manager_name": "Carlos Abreu",
       "league_rank": 26,
       "league_last_rank": 25,
-      "league_total": 1001,
-      "event_points_from_standings": 63,
+      "league_total": 1002,
+      "event_points_from_standings": 64,
       "monthly_rank": 31,
       "monthly_last_rank": 36,
-      "monthly_total": 285,
-      "monthly_live_points": 285,
-      "monthly_live_rank": 34,
+      "monthly_total": 286,
+      "monthly_live_points": 287,
+      "monthly_live_rank": 33,
       "is_me": false,
       "picks_status": "ok",
       "picks_error": null,
@@ -8533,10 +8533,10 @@
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
+          "live_points": 1,
+          "minutes": 17,
           "bonus": 0,
-          "bps": 0
+          "bps": 4
         },
         {
           "element": 79,
@@ -8638,13 +8638,271 @@
         }
       ],
       "current_gw_transfers": [],
-      "gw_rank_live": 17
+      "gw_rank_live": 18
+    },
+    {
+      "entry_id": 1947911,
+      "team_name": "AOC FC",
+      "manager_name": "Jorge Costa",
+      "league_rank": 27,
+      "league_last_rank": 28,
+      "league_total": 993,
+      "event_points_from_standings": 59,
+      "monthly_rank": 24,
+      "monthly_last_rank": 25,
+      "monthly_total": 298,
+      "monthly_live_points": 299,
+      "monthly_live_rank": 26,
+      "is_me": false,
+      "picks_status": "ok",
+      "picks_error": null,
+      "active_chip": "3xc",
+      "entry_history": {
+        "event": 17,
+        "points": 58,
+        "total_points": 992,
+        "rank": 1761408,
+        "rank_sort": 1776273,
+        "overall_rank": 2079772,
+        "percentile_rank": 20,
+        "overall_rank_percentage": "18",
+        "bank": 7,
+        "value": 1018,
+        "event_transfers": 1,
+        "event_transfers_cost": 0,
+        "points_on_bench": 18
+      },
+      "automatic_subs": [],
+      "picks": [
+        {
+          "element": 109,
+          "web_name": "Verbruggen",
+          "team": 5,
+          "team_short": "BHA",
+          "position": 1,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 7,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 30
+        },
+        {
+          "element": 391,
+          "web_name": "Gvardiol",
+          "team": 15,
+          "team_short": "MCI",
+          "position": 2,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 5,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 20
+        },
+        {
+          "element": 8,
+          "web_name": "Calafiori",
+          "team": 1,
+          "team_short": "ARS",
+          "position": 3,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 0,
+          "minutes": 0,
+          "bonus": 0,
+          "bps": 0
+        },
+        {
+          "element": 334,
+          "web_name": "Muharemović",
+          "team": 13,
+          "team_short": "LEE",
+          "position": 4,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 1,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 5
+        },
+        {
+          "element": 124,
+          "web_name": "Groß",
+          "team": 5,
+          "team_short": "BHA",
+          "position": 5,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 3,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 12
+        },
+        {
+          "element": 426,
+          "web_name": "B.Fernandes",
+          "team": 16,
+          "team_short": "MUN",
+          "position": 6,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 1,
+          "minutes": 17,
+          "bonus": 0,
+          "bps": 11
+        },
+        {
+          "element": 127,
+          "web_name": "Gomez",
+          "team": 5,
+          "team_short": "BHA",
+          "position": 7,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 2,
+          "minutes": 70,
+          "bonus": 0,
+          "bps": 9
+        },
+        {
+          "element": 183,
+          "web_name": "Rudoni",
+          "team": 7,
+          "team_short": "COV",
+          "position": 8,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 0,
+          "minutes": 0,
+          "bonus": 0,
+          "bps": 0
+        },
+        {
+          "element": 106,
+          "web_name": "Thiago",
+          "team": 4,
+          "team_short": "BRE",
+          "position": 9,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 2,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 5
+        },
+        {
+          "element": 346,
+          "web_name": "Calvert-Lewin",
+          "team": 13,
+          "team_short": "LEE",
+          "position": 10,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": true,
+          "live_points": 2,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 6
+        },
+        {
+          "element": 411,
+          "web_name": "Haaland",
+          "team": 15,
+          "team_short": "MCI",
+          "position": 11,
+          "multiplier": 3,
+          "is_captain": true,
+          "is_vice_captain": false,
+          "live_points": 12,
+          "minutes": 90,
+          "bonus": 3,
+          "bps": 48
+        },
+        {
+          "element": 496,
+          "web_name": "Kinsky",
+          "team": 19,
+          "team_short": "TOT",
+          "position": 12,
+          "multiplier": 0,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 10,
+          "minutes": 90,
+          "bonus": 3,
+          "bps": 36
+        },
+        {
+          "element": 87,
+          "web_name": "Ajer",
+          "team": 4,
+          "team_short": "BRE",
+          "position": 13,
+          "multiplier": 0,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 7,
+          "minutes": 90,
+          "bonus": 1,
+          "bps": 26
+        },
+        {
+          "element": 453,
+          "web_name": "Barnes",
+          "team": 17,
+          "team_short": "NEW",
+          "position": 14,
+          "multiplier": 0,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 2,
+          "minutes": 84,
+          "bonus": 0,
+          "bps": 21
+        },
+        {
+          "element": 449,
+          "web_name": "Hall",
+          "team": 17,
+          "team_short": "NEW",
+          "position": 15,
+          "multiplier": 0,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 1,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 14
+        }
+      ],
+      "current_gw_transfers": [
+        {
+          "element_in": 346,
+          "element_in_cost": 65,
+          "element_out": 223,
+          "element_out_cost": 63,
+          "entry": 1947911,
+          "event": 17,
+          "time": "2026-12-23T19:09:58.754098Z"
+        }
+      ],
+      "gw_rank_live": 21
     },
     {
       "entry_id": 1083541,
       "team_name": "Moreira's Team",
       "manager_name": "Moreira Ferreira",
-      "league_rank": 27,
+      "league_rank": 28,
       "league_last_rank": 32,
       "league_total": 993,
       "event_points_from_standings": 84,
@@ -8852,9 +9110,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 5,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 27
+          "bps": 26
         },
         {
           "element": 87,
@@ -8908,524 +9166,18 @@
       "gw_rank_live": 3
     },
     {
-      "entry_id": 1947911,
-      "team_name": "AOC FC",
-      "manager_name": "Jorge Costa",
-      "league_rank": 28,
-      "league_last_rank": 28,
-      "league_total": 992,
-      "event_points_from_standings": 58,
-      "monthly_rank": 23,
-      "monthly_last_rank": 25,
-      "monthly_total": 297,
-      "monthly_live_points": 297,
-      "monthly_live_rank": 26,
-      "is_me": false,
-      "picks_status": "ok",
-      "picks_error": null,
-      "active_chip": "3xc",
-      "entry_history": {
-        "event": 17,
-        "points": 58,
-        "total_points": 992,
-        "rank": 1761408,
-        "rank_sort": 1776273,
-        "overall_rank": 2079772,
-        "percentile_rank": 20,
-        "overall_rank_percentage": "18",
-        "bank": 7,
-        "value": 1018,
-        "event_transfers": 1,
-        "event_transfers_cost": 0,
-        "points_on_bench": 18
-      },
-      "automatic_subs": [],
-      "picks": [
-        {
-          "element": 109,
-          "web_name": "Verbruggen",
-          "team": 5,
-          "team_short": "BHA",
-          "position": 1,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 7,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 30
-        },
-        {
-          "element": 391,
-          "web_name": "Gvardiol",
-          "team": 15,
-          "team_short": "MCI",
-          "position": 2,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 5,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 20
-        },
-        {
-          "element": 8,
-          "web_name": "Calafiori",
-          "team": 1,
-          "team_short": "ARS",
-          "position": 3,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
-          "bonus": 0,
-          "bps": 0
-        },
-        {
-          "element": 334,
-          "web_name": "Muharemović",
-          "team": 13,
-          "team_short": "LEE",
-          "position": 4,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 1,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 5
-        },
-        {
-          "element": 124,
-          "web_name": "Groß",
-          "team": 5,
-          "team_short": "BHA",
-          "position": 5,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 3,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 12
-        },
-        {
-          "element": 426,
-          "web_name": "B.Fernandes",
-          "team": 16,
-          "team_short": "MUN",
-          "position": 6,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
-          "bonus": 0,
-          "bps": 0
-        },
-        {
-          "element": 127,
-          "web_name": "Gomez",
-          "team": 5,
-          "team_short": "BHA",
-          "position": 7,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 2,
-          "minutes": 70,
-          "bonus": 0,
-          "bps": 9
-        },
-        {
-          "element": 183,
-          "web_name": "Rudoni",
-          "team": 7,
-          "team_short": "COV",
-          "position": 8,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
-          "bonus": 0,
-          "bps": 0
-        },
-        {
-          "element": 106,
-          "web_name": "Thiago",
-          "team": 4,
-          "team_short": "BRE",
-          "position": 9,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 2,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 5
-        },
-        {
-          "element": 346,
-          "web_name": "Calvert-Lewin",
-          "team": 13,
-          "team_short": "LEE",
-          "position": 10,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": true,
-          "live_points": 2,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 6
-        },
-        {
-          "element": 411,
-          "web_name": "Haaland",
-          "team": 15,
-          "team_short": "MCI",
-          "position": 11,
-          "multiplier": 3,
-          "is_captain": true,
-          "is_vice_captain": false,
-          "live_points": 12,
-          "minutes": 90,
-          "bonus": 3,
-          "bps": 48
-        },
-        {
-          "element": 496,
-          "web_name": "Kinsky",
-          "team": 19,
-          "team_short": "TOT",
-          "position": 12,
-          "multiplier": 0,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 10,
-          "minutes": 90,
-          "bonus": 3,
-          "bps": 36
-        },
-        {
-          "element": 87,
-          "web_name": "Ajer",
-          "team": 4,
-          "team_short": "BRE",
-          "position": 13,
-          "multiplier": 0,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 7,
-          "minutes": 90,
-          "bonus": 1,
-          "bps": 26
-        },
-        {
-          "element": 453,
-          "web_name": "Barnes",
-          "team": 17,
-          "team_short": "NEW",
-          "position": 14,
-          "multiplier": 0,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 2,
-          "minutes": 84,
-          "bonus": 0,
-          "bps": 21
-        },
-        {
-          "element": 449,
-          "web_name": "Hall",
-          "team": 17,
-          "team_short": "NEW",
-          "position": 15,
-          "multiplier": 0,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 1,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 14
-        }
-      ],
-      "current_gw_transfers": [
-        {
-          "element_in": 346,
-          "element_in_cost": 65,
-          "element_out": 223,
-          "element_out_cost": 63,
-          "entry": 1947911,
-          "event": 17,
-          "time": "2026-12-23T19:09:58.754098Z"
-        }
-      ],
-      "gw_rank_live": 23
-    },
-    {
-      "entry_id": 6165505,
-      "team_name": "Fuzileiros do Amor",
-      "manager_name": "Diogo Azevedo",
-      "league_rank": 29,
-      "league_last_rank": 27,
-      "league_total": 982,
-      "event_points_from_standings": 48,
-      "monthly_rank": 34,
-      "monthly_last_rank": 27,
-      "monthly_total": 282,
-      "monthly_live_points": 287,
-      "monthly_live_rank": 33,
-      "is_me": false,
-      "picks_status": "ok",
-      "picks_error": null,
-      "active_chip": null,
-      "entry_history": {
-        "event": 17,
-        "points": 43,
-        "total_points": 977,
-        "rank": 5885985,
-        "rank_sort": 5980227,
-        "overall_rank": 2553462,
-        "percentile_rank": 55,
-        "overall_rank_percentage": "22",
-        "bank": 8,
-        "value": 1026,
-        "event_transfers": 0,
-        "event_transfers_cost": 0,
-        "points_on_bench": 20
-      },
-      "automatic_subs": [],
-      "picks": [
-        {
-          "element": 1,
-          "web_name": "Raya",
-          "team": 1,
-          "team_short": "ARS",
-          "position": 1,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
-          "bonus": 0,
-          "bps": 0
-        },
-        {
-          "element": 8,
-          "web_name": "Calafiori",
-          "team": 1,
-          "team_short": "ARS",
-          "position": 2,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
-          "bonus": 0,
-          "bps": 0
-        },
-        {
-          "element": 115,
-          "web_name": "De Cuyper",
-          "team": 5,
-          "team_short": "BHA",
-          "position": 3,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 10,
-          "minutes": 80,
-          "bonus": 1,
-          "bps": 36
-        },
-        {
-          "element": 362,
-          "web_name": "Jacquet",
-          "team": 14,
-          "team_short": "LIV",
-          "position": 4,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 2,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 9
-        },
-        {
-          "element": 68,
-          "web_name": "Tavernier",
-          "team": 3,
-          "team_short": "BOU",
-          "position": 5,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 2,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 18
-        },
-        {
-          "element": 124,
-          "web_name": "Groß",
-          "team": 5,
-          "team_short": "BHA",
-          "position": 6,
-          "multiplier": 2,
-          "is_captain": true,
-          "is_vice_captain": false,
-          "live_points": 3,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 12
-        },
-        {
-          "element": 40,
-          "web_name": "Rogers",
-          "team": 6,
-          "team_short": "CHE",
-          "position": 7,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 5,
-          "minutes": 86,
-          "bonus": 0,
-          "bps": 27
-        },
-        {
-          "element": 366,
-          "web_name": "Wirtz",
-          "team": 14,
-          "team_short": "LIV",
-          "position": 8,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": true,
-          "live_points": 1,
-          "minutes": 19,
-          "bonus": 0,
-          "bps": 5
-        },
-        {
-          "element": 166,
-          "web_name": "N.Jackson",
-          "team": 2,
-          "team_short": "AVL",
-          "position": 9,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 9,
-          "minutes": 76,
-          "bonus": 3,
-          "bps": 38
-        },
-        {
-          "element": 79,
-          "web_name": "Evanilson",
-          "team": 3,
-          "team_short": "BOU",
-          "position": 10,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 1,
-          "minutes": 27,
-          "bonus": 0,
-          "bps": 6
-        },
-        {
-          "element": 411,
-          "web_name": "Haaland",
-          "team": 15,
-          "team_short": "MCI",
-          "position": 11,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 12,
-          "minutes": 90,
-          "bonus": 3,
-          "bps": 48
-        },
-        {
-          "element": 496,
-          "web_name": "Kinsky",
-          "team": 19,
-          "team_short": "TOT",
-          "position": 12,
-          "multiplier": 0,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 10,
-          "minutes": 90,
-          "bonus": 3,
-          "bps": 36
-        },
-        {
-          "element": 453,
-          "web_name": "Barnes",
-          "team": 17,
-          "team_short": "NEW",
-          "position": 13,
-          "multiplier": 0,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 2,
-          "minutes": 84,
-          "bonus": 0,
-          "bps": 21
-        },
-        {
-          "element": 449,
-          "web_name": "Hall",
-          "team": 17,
-          "team_short": "NEW",
-          "position": 14,
-          "multiplier": 0,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 1,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 14
-        },
-        {
-          "element": 259,
-          "web_name": "Diop",
-          "team": 12,
-          "team_short": "IPS",
-          "position": 15,
-          "multiplier": 0,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "live_points": 8,
-          "minutes": 90,
-          "bonus": 0,
-          "bps": 23
-        }
-      ],
-      "current_gw_transfers": [],
-      "gw_rank_live": 37
-    },
-    {
       "entry_id": 1540071,
       "team_name": "P&B Axadrezado",
       "manager_name": "Joaquim Silva",
-      "league_rank": 30,
+      "league_rank": 29,
       "league_last_rank": 26,
-      "league_total": 982,
-      "event_points_from_standings": 44,
+      "league_total": 983,
+      "event_points_from_standings": 45,
       "monthly_rank": 29,
       "monthly_last_rank": 21,
-      "monthly_total": 289,
-      "monthly_live_points": 294,
-      "monthly_live_rank": 29,
+      "monthly_total": 290,
+      "monthly_live_points": 296,
+      "monthly_live_rank": 28,
       "is_me": false,
       "picks_status": "ok",
       "picks_error": null,
@@ -9555,9 +9307,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 5,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 27
+          "bps": 26
         },
         {
           "element": 167,
@@ -9568,10 +9320,10 @@
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
+          "live_points": 1,
+          "minutes": 17,
           "bonus": 0,
-          "bps": 0
+          "bps": 3
         },
         {
           "element": 106,
@@ -9753,6 +9505,254 @@
       "gw_rank_live": 42
     },
     {
+      "entry_id": 6165505,
+      "team_name": "Fuzileiros do Amor",
+      "manager_name": "Diogo Azevedo",
+      "league_rank": 30,
+      "league_last_rank": 27,
+      "league_total": 982,
+      "event_points_from_standings": 48,
+      "monthly_rank": 34,
+      "monthly_last_rank": 27,
+      "monthly_total": 282,
+      "monthly_live_points": 287,
+      "monthly_live_rank": 33,
+      "is_me": false,
+      "picks_status": "ok",
+      "picks_error": null,
+      "active_chip": null,
+      "entry_history": {
+        "event": 17,
+        "points": 43,
+        "total_points": 977,
+        "rank": 5885985,
+        "rank_sort": 5980227,
+        "overall_rank": 2553462,
+        "percentile_rank": 55,
+        "overall_rank_percentage": "22",
+        "bank": 8,
+        "value": 1026,
+        "event_transfers": 0,
+        "event_transfers_cost": 0,
+        "points_on_bench": 20
+      },
+      "automatic_subs": [],
+      "picks": [
+        {
+          "element": 1,
+          "web_name": "Raya",
+          "team": 1,
+          "team_short": "ARS",
+          "position": 1,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 0,
+          "minutes": 0,
+          "bonus": 0,
+          "bps": 0
+        },
+        {
+          "element": 8,
+          "web_name": "Calafiori",
+          "team": 1,
+          "team_short": "ARS",
+          "position": 2,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 0,
+          "minutes": 0,
+          "bonus": 0,
+          "bps": 0
+        },
+        {
+          "element": 115,
+          "web_name": "De Cuyper",
+          "team": 5,
+          "team_short": "BHA",
+          "position": 3,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 10,
+          "minutes": 80,
+          "bonus": 1,
+          "bps": 36
+        },
+        {
+          "element": 362,
+          "web_name": "Jacquet",
+          "team": 14,
+          "team_short": "LIV",
+          "position": 4,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 2,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 9
+        },
+        {
+          "element": 68,
+          "web_name": "Tavernier",
+          "team": 3,
+          "team_short": "BOU",
+          "position": 5,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 2,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 18
+        },
+        {
+          "element": 124,
+          "web_name": "Groß",
+          "team": 5,
+          "team_short": "BHA",
+          "position": 6,
+          "multiplier": 2,
+          "is_captain": true,
+          "is_vice_captain": false,
+          "live_points": 3,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 12
+        },
+        {
+          "element": 40,
+          "web_name": "Rogers",
+          "team": 6,
+          "team_short": "CHE",
+          "position": 7,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 5,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 26
+        },
+        {
+          "element": 366,
+          "web_name": "Wirtz",
+          "team": 14,
+          "team_short": "LIV",
+          "position": 8,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": true,
+          "live_points": 1,
+          "minutes": 19,
+          "bonus": 0,
+          "bps": 5
+        },
+        {
+          "element": 166,
+          "web_name": "N.Jackson",
+          "team": 2,
+          "team_short": "AVL",
+          "position": 9,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 9,
+          "minutes": 76,
+          "bonus": 3,
+          "bps": 38
+        },
+        {
+          "element": 79,
+          "web_name": "Evanilson",
+          "team": 3,
+          "team_short": "BOU",
+          "position": 10,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 1,
+          "minutes": 27,
+          "bonus": 0,
+          "bps": 6
+        },
+        {
+          "element": 411,
+          "web_name": "Haaland",
+          "team": 15,
+          "team_short": "MCI",
+          "position": 11,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 12,
+          "minutes": 90,
+          "bonus": 3,
+          "bps": 48
+        },
+        {
+          "element": 496,
+          "web_name": "Kinsky",
+          "team": 19,
+          "team_short": "TOT",
+          "position": 12,
+          "multiplier": 0,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 10,
+          "minutes": 90,
+          "bonus": 3,
+          "bps": 36
+        },
+        {
+          "element": 453,
+          "web_name": "Barnes",
+          "team": 17,
+          "team_short": "NEW",
+          "position": 13,
+          "multiplier": 0,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 2,
+          "minutes": 84,
+          "bonus": 0,
+          "bps": 21
+        },
+        {
+          "element": 449,
+          "web_name": "Hall",
+          "team": 17,
+          "team_short": "NEW",
+          "position": 14,
+          "multiplier": 0,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 1,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 14
+        },
+        {
+          "element": 259,
+          "web_name": "Diop",
+          "team": 12,
+          "team_short": "IPS",
+          "position": 15,
+          "multiplier": 0,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "live_points": 8,
+          "minutes": 90,
+          "bonus": 0,
+          "bps": 23
+        }
+      ],
+      "current_gw_transfers": [],
+      "gw_rank_live": 39
+    },
+    {
       "entry_id": 1265191,
       "team_name": "OndeVaiUmVaoTodos",
       "manager_name": "Jose Amorim",
@@ -9760,11 +9760,11 @@
       "league_last_rank": 30,
       "league_total": 974,
       "event_points_from_standings": 50,
-      "monthly_rank": 45,
+      "monthly_rank": 46,
       "monthly_last_rank": 46,
       "monthly_total": 257,
       "monthly_live_points": 263,
-      "monthly_live_rank": 44,
+      "monthly_live_rank": 45,
       "is_me": false,
       "picks_status": "ok",
       "picks_error": null,
@@ -9894,9 +9894,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 5,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 27
+          "bps": 26
         },
         {
           "element": 411,
@@ -10022,7 +10022,7 @@
       "monthly_last_rank": 22,
       "monthly_total": 302,
       "monthly_live_points": 307,
-      "monthly_live_rank": 21,
+      "monthly_live_rank": 22,
       "is_me": false,
       "picks_status": "ok",
       "picks_error": null,
@@ -10110,9 +10110,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 5,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 27
+          "bps": 26
         },
         {
           "element": 124,
@@ -10424,9 +10424,9 @@
           "is_captain": false,
           "is_vice_captain": true,
           "live_points": 5,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 27
+          "bps": 26
         },
         {
           "element": 346,
@@ -10522,12 +10522,12 @@
       "manager_name": "Bruno Maia",
       "league_rank": 34,
       "league_last_rank": 40,
-      "league_total": 963,
-      "event_points_from_standings": 83,
+      "league_total": 964,
+      "event_points_from_standings": 84,
       "monthly_rank": 25,
       "monthly_last_rank": 42,
-      "monthly_total": 296,
-      "monthly_live_points": 312,
+      "monthly_total": 297,
+      "monthly_live_points": 314,
       "monthly_live_rank": 19,
       "is_me": false,
       "picks_status": "ok",
@@ -10629,10 +10629,10 @@
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
+          "live_points": 1,
+          "minutes": 17,
           "bonus": 0,
-          "bps": 0
+          "bps": 5
         },
         {
           "element": 369,
@@ -10756,9 +10756,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 3,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 0
+          "bps": -1
         }
       ],
       "current_gw_transfers": [
@@ -10772,7 +10772,7 @@
           "time": "2026-12-25T19:27:35.304047Z"
         }
       ],
-      "gw_rank_live": 4
+      "gw_rank_live": 3
     },
     {
       "entry_id": 1329503,
@@ -10874,9 +10874,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 5,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 27
+          "bps": 26
         },
         {
           "element": 366,
@@ -11047,13 +11047,13 @@
       "manager_name": "João Pinho de Almeida",
       "league_rank": 36,
       "league_last_rank": 33,
-      "league_total": 959,
-      "event_points_from_standings": 56,
-      "monthly_rank": 12,
+      "league_total": 960,
+      "event_points_from_standings": 57,
+      "monthly_rank": 13,
       "monthly_last_rank": 9,
-      "monthly_total": 319,
-      "monthly_live_points": 322,
-      "monthly_live_rank": 13,
+      "monthly_total": 320,
+      "monthly_live_points": 324,
+      "monthly_live_rank": 12,
       "is_me": false,
       "picks_status": "ok",
       "picks_error": null,
@@ -11154,10 +11154,10 @@
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
+          "live_points": 1,
+          "minutes": 17,
           "bonus": 0,
-          "bps": 0
+          "bps": 11
         },
         {
           "element": 366,
@@ -11548,7 +11548,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 1,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
           "bps": -2
         }
@@ -11564,7 +11564,7 @@
           "time": "2026-12-26T08:24:02.420859Z"
         }
       ],
-      "gw_rank_live": 23
+      "gw_rank_live": 25
     },
     {
       "entry_id": 3391451,
@@ -11578,7 +11578,7 @@
       "monthly_last_rank": 39,
       "monthly_total": 285,
       "monthly_live_points": 285,
-      "monthly_live_rank": 34,
+      "monthly_live_rank": 35,
       "is_me": false,
       "picks_status": "ok",
       "picks_error": null,
@@ -11840,7 +11840,7 @@
           "time": "2026-12-21T10:44:29.298485Z"
         }
       ],
-      "gw_rank_live": 12
+      "gw_rank_live": 13
     },
     {
       "entry_id": 2791178,
@@ -11848,13 +11848,13 @@
       "manager_name": "Urgel Martins",
       "league_rank": 39,
       "league_last_rank": 37,
-      "league_total": 945,
-      "event_points_from_standings": 61,
+      "league_total": 946,
+      "event_points_from_standings": 62,
       "monthly_rank": 16,
       "monthly_last_rank": 15,
-      "monthly_total": 314,
-      "monthly_live_points": 321,
-      "monthly_live_rank": 15,
+      "monthly_total": 315,
+      "monthly_live_points": 323,
+      "monthly_live_rank": 14,
       "is_me": false,
       "picks_status": "ok",
       "picks_error": null,
@@ -11942,9 +11942,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 6,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 1,
-          "bps": 28
+          "bps": 31
         },
         {
           "element": 124,
@@ -11997,10 +11997,10 @@
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": true,
-          "live_points": 0,
-          "minutes": 0,
+          "live_points": 1,
+          "minutes": 17,
           "bonus": 0,
-          "bps": 0
+          "bps": 7
         },
         {
           "element": 26,
@@ -12082,9 +12082,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 3,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 0
+          "bps": -1
         }
       ],
       "current_gw_transfers": [
@@ -12166,7 +12166,7 @@
       "monthly_last_rank": 30,
       "monthly_total": 292,
       "monthly_live_points": 299,
-      "monthly_live_rank": 25,
+      "monthly_live_rank": 26,
       "is_me": false,
       "picks_status": "ok",
       "picks_error": null,
@@ -12282,9 +12282,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 6,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 1,
-          "bps": 28
+          "bps": 31
         },
         {
           "element": 286,
@@ -12352,9 +12352,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 3,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 15
+          "bps": 17
         },
         {
           "element": 31,
@@ -12427,13 +12427,13 @@
       "manager_name": "Miguel Pinto",
       "league_rank": 41,
       "league_last_rank": 41,
-      "league_total": 937,
-      "event_points_from_standings": 57,
+      "league_total": 939,
+      "event_points_from_standings": 59,
       "monthly_rank": 44,
       "monthly_last_rank": 47,
-      "monthly_total": 261,
-      "monthly_live_points": 261,
-      "monthly_live_rank": 45,
+      "monthly_total": 263,
+      "monthly_live_points": 265,
+      "monthly_live_rank": 44,
       "is_me": false,
       "picks_status": "ok",
       "picks_error": null,
@@ -12520,10 +12520,10 @@
           "multiplier": 2,
           "is_captain": true,
           "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
+          "live_points": 1,
+          "minutes": 17,
           "bonus": 0,
-          "bps": 0
+          "bps": 11
         },
         {
           "element": 52,
@@ -12713,7 +12713,7 @@
           "time": "2026-12-22T15:20:05.758242Z"
         }
       ],
-      "gw_rank_live": 26
+      "gw_rank_live": 21
     },
     {
       "entry_id": 6459767,
@@ -12723,11 +12723,11 @@
       "league_last_rank": 43,
       "league_total": 934,
       "event_points_from_standings": 65,
-      "monthly_rank": 13,
+      "monthly_rank": 14,
       "monthly_last_rank": 14,
       "monthly_total": 318,
       "monthly_live_points": 323,
-      "monthly_live_rank": 12,
+      "monthly_live_rank": 14,
       "is_me": false,
       "picks_status": "ok",
       "picks_error": null,
@@ -12829,9 +12829,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 5,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 27
+          "bps": 26
         },
         {
           "element": 124,
@@ -13105,9 +13105,9 @@
           "is_captain": true,
           "is_vice_captain": false,
           "live_points": 5,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 27
+          "bps": 26
         },
         {
           "element": 53,
@@ -13209,7 +13209,7 @@
         }
       ],
       "current_gw_transfers": [],
-      "gw_rank_live": 23
+      "gw_rank_live": 25
     },
     {
       "entry_id": 1964375,
@@ -13217,12 +13217,12 @@
       "manager_name": "Joao Tiago Santos",
       "league_rank": 44,
       "league_last_rank": 44,
-      "league_total": 902,
-      "event_points_from_standings": 63,
+      "league_total": 903,
+      "event_points_from_standings": 64,
       "monthly_rank": 27,
       "monthly_last_rank": 31,
-      "monthly_total": 293,
-      "monthly_live_points": 302,
+      "monthly_total": 294,
+      "monthly_live_points": 304,
       "monthly_live_rank": 23,
       "is_me": false,
       "picks_status": "ok",
@@ -13255,9 +13255,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 3,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 15
+          "bps": 17
         },
         {
           "element": 391,
@@ -13325,9 +13325,9 @@
           "is_captain": false,
           "is_vice_captain": true,
           "live_points": 6,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 1,
-          "bps": 28
+          "bps": 31
         },
         {
           "element": 427,
@@ -13338,10 +13338,10 @@
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
+          "live_points": 1,
+          "minutes": 17,
           "bonus": 0,
-          "bps": 0
+          "bps": 5
         },
         {
           "element": 627,
@@ -13437,9 +13437,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 1,
-          "minutes": 12,
+          "minutes": 16,
           "bonus": 0,
-          "bps": 3
+          "bps": 5
         },
         {
           "element": 259,
@@ -13467,7 +13467,7 @@
           "time": "2026-12-26T08:38:33.195962Z"
         }
       ],
-      "gw_rank_live": 17
+      "gw_rank_live": 18
     },
     {
       "entry_id": 4858534,
@@ -13477,7 +13477,7 @@
       "league_last_rank": 45,
       "league_total": 884,
       "event_points_from_standings": 55,
-      "monthly_rank": 38,
+      "monthly_rank": 39,
       "monthly_last_rank": 40,
       "monthly_total": 272,
       "monthly_live_points": 277,
@@ -13583,9 +13583,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 5,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 27
+          "bps": 26
         },
         {
           "element": 127,
@@ -13725,7 +13725,7 @@
           "time": "2026-12-23T21:35:51.302110Z"
         }
       ],
-      "gw_rank_live": 28
+      "gw_rank_live": 29
     },
     {
       "entry_id": 6380348,
@@ -13841,9 +13841,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 5,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 27
+          "bps": 26
         },
         {
           "element": 94,
@@ -13973,7 +13973,7 @@
         }
       ],
       "current_gw_transfers": [],
-      "gw_rank_live": 34
+      "gw_rank_live": 35
     },
     {
       "entry_id": 1831903,
@@ -13981,13 +13981,13 @@
       "manager_name": "Bruno Faria",
       "league_rank": 47,
       "league_last_rank": 47,
-      "league_total": 757,
-      "event_points_from_standings": 37,
+      "league_total": 759,
+      "event_points_from_standings": 39,
       "monthly_rank": 43,
       "monthly_last_rank": 35,
-      "monthly_total": 262,
-      "monthly_live_points": 264,
-      "monthly_live_rank": 43,
+      "monthly_total": 264,
+      "monthly_live_points": 268,
+      "monthly_live_rank": 42,
       "is_me": false,
       "picks_status": "ok",
       "picks_error": null,
@@ -14075,9 +14075,9 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 2,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
-          "bps": 17
+          "bps": 19
         },
         {
           "element": 124,
@@ -14116,10 +14116,10 @@
           "multiplier": 2,
           "is_captain": true,
           "is_vice_captain": false,
-          "live_points": 0,
-          "minutes": 0,
+          "live_points": 1,
+          "minutes": 17,
           "bonus": 0,
-          "bps": 0
+          "bps": 11
         },
         {
           "element": 411,
@@ -14201,7 +14201,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "live_points": 1,
-          "minutes": 86,
+          "minutes": 90,
           "bonus": 0,
           "bps": -2
         },
@@ -14225,7 +14225,7 @@
     }
   ],
   "errors": [],
-  "fixture_status_generated_at_utc": "2026-12-27T15:44:58.191522+00:00",
+  "fixture_status_generated_at_utc": "2026-12-27T16:49:23.447189+00:00",
   "fixtures": [
     {
       "id": 161,
@@ -14365,7 +14365,7 @@
       "team_a_score": 3,
       "started": true,
       "finished": false,
-      "minutes": 86,
+      "minutes": 90,
       "status": "in_progress",
       "score_final": false,
       "bonus_stats_present": true,
@@ -14377,16 +14377,16 @@
       "kickoff_time": "2026-12-27T16:30:00Z",
       "team_h": 16,
       "team_h_short": "MUN",
-      "team_h_score": null,
+      "team_h_score": 0,
       "team_a": 18,
       "team_a_short": "NFO",
-      "team_a_score": null,
-      "started": false,
+      "team_a_score": 0,
+      "started": true,
       "finished": false,
-      "minutes": 0,
-      "status": "not_started",
+      "minutes": 17,
+      "status": "in_progress",
       "score_final": false,
-      "bonus_stats_present": false,
+      "bonus_stats_present": true,
       "provisional_full_time": false
     },
     {
