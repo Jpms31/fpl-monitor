@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at_utc": "2027-01-02T01:35:58.393189+00:00",
+  "generated_at_utc": "2027-01-02T02:49:32.755685+00:00",
   "source": "Official Fantasy Premier League public API via GitHub Actions",
   "league": {
     "id": 369689,
@@ -2249,7 +2249,7 @@
           "live_points": 4,
           "minutes": 90,
           "bonus": 0,
-          "bps": 20
+          "bps": 18
         },
         {
           "element": 124,
@@ -3961,7 +3961,7 @@
           "live_points": 4,
           "minutes": 90,
           "bonus": 0,
-          "bps": 20
+          "bps": 18
         },
         {
           "element": 8,
@@ -5264,7 +5264,7 @@
           "live_points": 4,
           "minutes": 90,
           "bonus": 0,
-          "bps": 20
+          "bps": 18
         },
         {
           "element": 15,
@@ -6949,7 +6949,7 @@
           "live_points": 4,
           "minutes": 90,
           "bonus": 0,
-          "bps": 20
+          "bps": 18
         },
         {
           "element": 8,
@@ -7577,7 +7577,7 @@
           "live_points": 4,
           "minutes": 90,
           "bonus": 0,
-          "bps": 20
+          "bps": 18
         },
         {
           "element": 31,
@@ -8265,7 +8265,7 @@
           "live_points": 4,
           "minutes": 90,
           "bonus": 0,
-          "bps": 20
+          "bps": 18
         }
       ],
       "current_gw_transfers": [
@@ -12021,7 +12021,7 @@
           "live_points": 4,
           "minutes": 90,
           "bonus": 0,
-          "bps": 20
+          "bps": 18
         },
         {
           "element": 8,
@@ -13210,7 +13210,7 @@
           "live_points": 4,
           "minutes": 90,
           "bonus": 0,
-          "bps": 20
+          "bps": 18
         }
       ],
       "current_gw_transfers": [],
@@ -14123,7 +14123,7 @@
           "live_points": 4,
           "minutes": 90,
           "bonus": 0,
-          "bps": 20
+          "bps": 18
         },
         {
           "element": 52,
@@ -14357,7 +14357,7 @@
           "live_points": 4,
           "minutes": 90,
           "bonus": 0,
-          "bps": 20
+          "bps": 18
         },
         {
           "element": 449,
@@ -14552,7 +14552,7 @@
     }
   ],
   "errors": [],
-  "fixture_status_generated_at_utc": "2027-01-02T01:35:58.631985+00:00",
+  "fixture_status_generated_at_utc": "2027-01-02T02:49:33.078287+00:00",
   "fixtures": [
     {
       "id": 186,
